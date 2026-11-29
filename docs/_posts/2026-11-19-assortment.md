@@ -7,6 +7,20 @@ categories: Crônica
 
 ## Assortment 28.Nov26
 
+### Flash Gordon und GTA6
+
+War am Abend im Kino Flash Gordon, 1980. Hatte erwartet dass da nur Nerd-Bros drin sitzen werden. Ich schätz es waren insgesamt 35-45 Besucher, und zur Überraschung einige gemischte M/W Pärchen.
+
+Ich frage mich warum? Und so muss eine These her, egal wie. Also. Es ist ja so.
+
+Laut BBC sind 6% der Girlfriends jealous about their boys playing GTA6. Denn dort gibt's jetzt etwas, das wir von Ren'Py Spielen schon seit Ewigkeiten kennen: Beziehungssimulation. Nur bei der Spielelawine dieser alten Python-Engine waren und sind (laut Volksmund) hauptsächlich Spielerinnen zugange. So wie bei Romance Novels.
+
+Das Phänomen nennt sich, seitdem 6% der Spielmänner das machen, "Microcheating". Und darum, so meine These, gehen jetzt die Mädls mit den Jungs Flash Gordon schauen, weil die junge Ornella Muti wär schon einen "oh yeah" Microcheat wert. Also bitte, das sag nicht ich, das rutscht Flash Gordon bei der Gedankenübertragung mit der Hauptloveinterestess raus.
+
+Warum startet der Flash auch die Telepathiemaschine während die Ornella auf ihm rumturnt? Das ist doch genauso blöd wie im Kinositz neben der Freundin wenn Lea neben Jabba auf der Leinwand. Muti ist so wie sich der italienische Mannfilmkostümant halt die römische Zukunft gleich Vergangenheit vorstellt (think Fellini, Zeffirelli). Die noch knappere Prinzessin Lea in "Return" war dann erst '83, zum Glück machte Lucas sein schlichteres eigenes Ding aber das sind Details die nichts zur Sache tun hier.
+
+Aber man darf es wohl auch bei den 6% noch immer geil finden wenn Dr. Hans Zarkov (gespielt vom grandiosen Topol) einen Code mit den "Seaman Prime Numbers" (oder Zeeman?) knackt. Oder ist ein Chat mit Claude über  die Riemann Primzahlen auch Microcheating? Während Orkane und Stürme jetzt männlich sind, wird die KI wohl nie einen weiblichen Namen bekommen.
+
 ### Krypto
 
 Folgende Aussage von Scott Aaronson ist mit einem erfolgreichen KI Beweis P ungleich NP vereinbar.
