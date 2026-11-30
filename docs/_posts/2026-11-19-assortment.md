@@ -7,6 +7,21 @@ categories: Crônica
 
 ## Assortment 30.Nov26
 
+### Spanien
+
+Verteilung der Wählerstimmen
+
+|           | rot     | schwarz | blau |
+|---------|--------|--------|-------|
+| 2023 | 32% | 33% |12% |
+| 2026 | 29% | 33% |16% |
+
+Im Ö1 Mittagsjournal wurde die bisherige Politik von Sanchez als "galt als Mustergültig in Migrationspolitik" bezeichnet. So ein Schmarrn, bei vielen hat das nicht gegolten, sag ich jetzt auch einfach mal so.
+
+Im Ö1 Frühjournal wird von "Rechtswende" gesprochen. Wo bitte? Es ist zum Auswandern. Die roten haben 4% an die blauen abgegeben. Das ist eine normale Demokratieschwankung. Fuckin 4%, Leute. Demokratie, Leute, Mitte-Rechts, Leute, nix Wende, Leute. Bei so einem Wahlergebnis in Österreich wär ich sowas von stolz auf das vernünftige Ergebnis.
+
+Ich weiss schon, diese Zweitgeborenen aus der Extremadura, die tun gern Conquista. Deswegen, gell, hab ich Französisch genommen, Diplomatensprache und so. So ein Schmarrn. Hätt Spanisch nehmen sollen.
+
 ### Induktion
 
 Die LLMs betreiben induktives Denken. Keine kühnen Vermutungen sondern der wahrscheinlichste Schluss. Wahrscheinlichkeit definiert als relative Anzahl, als Häufigkeit im Datensample.
@@ -39,7 +54,7 @@ Laut BBC sind 6% der Girlfriends jealous about their boys playing GTA6 ("in no h
 
 Das Phänomen nennt sich, seitdem 6% der Spielmänner das machen, "Microcheating". Und darum, so meine These, gehen jetzt die Mädls mit den Jungs Flash Gordon schauen, weil die junge Ornella Muti wär schon einen "oh yeah" Microcheat wert. Also bitte, das sag nicht ich, das rutscht Flash Gordon bei der Gedankenübertragung mit der Hauptloveinterestess raus.
 
-Warum startet der Flash auch die Telepathiemaschine während die Ornella auf ihm rumturnt? Das ist doch genauso blöd wie im Kinositz neben der Freundin wenn Lea neben Jabba-the-Hutt auf der Leinwand. Die knappe Muti ist so wie sich der italienische Mannfilmkostümant halt die römisch-katholische Zukunft gleich Opernvergangenheit vorstellt (think Fellini, Zeffirelli). Die noch knappere Prinzessin Lea in "Return" war dann erst '83, zum Glück machte Lucas sein schlichteres eigenes Designding aber das sind Details die nichts weiter zur Sache tun hier, früher war halt mehr Lametta.
+Warum startet der Flash auch die Telepathiemaschine während die Ornella auf ihm rumturnt? Das ist doch genauso blöd wie im Kinositz neben der Freundin wenn Lea neben Jabba-the-Hutt auf der Leinwand. Die knappe Muti ist so wie sich der italienische Mannfilmkostümant halt die römisch-orientholische Zukunft gleich Opernvergangenheit vorstellt (think Fellini, Zeffirelli). Die noch knappere Prinzessin Lea in "Return" war dann erst '83, zum Glück machte Lucas sein schlichteres eigenes Designding aber das sind Details die nichts weiter zur Sache tun hier, früher war halt mehr Lametta.
 
 Aber man darf es wohl auch bei den 6% noch immer geil finden wenn Dr. Hans Zarkov (gespielt vom grandiosen Topol) einen Code mit den "Seaman Prime Numbers" (oder Zeeman?) knackt. Oder ist ein Chat mit Claude über  die Riemann Primzahlen auch Microcheating? Während grosse Orkane und Stürme jetzt männlich sind, wird die grosse KI wohl nie einen weiblichen Namen bekommen.
 
