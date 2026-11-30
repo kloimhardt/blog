@@ -5,21 +5,43 @@ date:   2026-11-19 06:00:00 +0100
 categories: Crônica
 ---
 
+## Assortment 30.Nov26
+
+### Induktion
+
+Die LLMs betreiben induktives Denken. Keine kühnen Vermutungen sondern der wahrscheinlichste Schluss. Wahrscheinlichkeit definiert als relative Anzahl, als Häufigkeit im Datensample.
+
+Die LLMs haben die Regeln der Sprache irgendwie implizit inhaliert. Ich will die Gültigkeit des induktiven Schlusses, insofern er von einem Menschen gezogen wird, auf jene Probleme beschränken, die der jeweilige Mensch in seiner Umgangssprache formulieren kann. Die verbale Sprache, das persönliche Gespräch, ist zentral.
+
+Die Umgangssprache enthält Weisheit, es ist der Common Sense, Eingebungen des Medizinmanns fallen nicht darunter, hier hat die Postmoderne (der Dekonstruktivismus) recht dass Sprache oft zum verhexen missbraucht wird, das ist aber nicht Umgangssprache.
+
+Darum stellt trotz Allem im Falle der Umgangssprache der induktive Schluss eine Wahrheit dar. Das Rabenparadox greift in der Umgangssprache nicht.
+
+Von den induktiv gewonnenen Wahrheiten kann ich nur wollen, dass sie von niemandem verleugnet werden.
+
+Sobald es um nichtverbale Erkenntnis geht, es also etwa über das Innere der Naturerscheinungen geht, es also um wissenschaftliche Erkenntnis geht, bestehe ich auf kühne Vermutungen und deren Überprüfung in der Natur.
+
+Von den wissenschaftlich gewonnenen Wahrheiten kann ich nur wollen, dass sie von jedem vertreten werden.
+
+Es ist der freie Wille der sich einem Protokoll unterwirft.
+
+Die Induktion ist der Ausdruck einer Menge von Fakten, die Wissenschaft ist die Erklärung dieser Fakten. Ich kann nur wollen dass Induktion von niemandem verleugnet und Wissenschaft von jedem vertreten wird.
+
 ## Assortment 28.Nov26
 
 ### Flash Gordon und GTA6
 
-War am Abend im Kino Flash Gordon, 1980. Hatte erwartet dass da nur Nerd-Bros drin sitzen werden. Ich schätz es waren insgesamt 35-45 Besucher, und zur Überraschung einige gemischte M/W Pärchen.
+War am Abend im Kino Flash Gordon, 1980. Hatte erwartet dass da nur Nerd-Bros drin sitzen. Ich schätz es waren insgesamt 35-45 Besucher, und zur Überraschung einige gemischte M/W Pärchen.
 
-Ich frage mich warum? Und so muss eine These her, egal wie. Also. Es ist ja so.
+Ich frage mich warum die Frauen? Und so muss eine These her, egal wie. Also. Es ist ja so.
 
-Laut BBC sind 6% der Girlfriends jealous about their boys playing GTA6. Denn dort gibt's jetzt etwas, das wir von Ren'Py Spielen schon seit Ewigkeiten kennen: Beziehungssimulation. Nur bei der Spielelawine dieser alten Python-Engine waren und sind (laut Volksmund) hauptsächlich Spielerinnen zugange. So wie bei Romance Novels.
+Laut BBC sind 6% der Girlfriends jealous about their boys playing GTA6 ("in no human way will my fiance ever play GTA6", TikTok). Denn dort gibt's jetzt etwas, das wir von Ren'Py "Otome" Spielen schon seit Ewigkeiten kennen: Beziehungssimulation. Nur bei der Spielelawine dieser alten Python-Engine waren und sind (laut Volksmund) hauptsächlich Spielerinnen zugange. So wie bei Romance Novels.
 
 Das Phänomen nennt sich, seitdem 6% der Spielmänner das machen, "Microcheating". Und darum, so meine These, gehen jetzt die Mädls mit den Jungs Flash Gordon schauen, weil die junge Ornella Muti wär schon einen "oh yeah" Microcheat wert. Also bitte, das sag nicht ich, das rutscht Flash Gordon bei der Gedankenübertragung mit der Hauptloveinterestess raus.
 
-Warum startet der Flash auch die Telepathiemaschine während die Ornella auf ihm rumturnt? Das ist doch genauso blöd wie im Kinositz neben der Freundin wenn Lea neben Jabba auf der Leinwand. Muti ist so wie sich der italienische Mannfilmkostümant halt die römische Zukunft gleich Vergangenheit vorstellt (think Fellini, Zeffirelli). Die noch knappere Prinzessin Lea in "Return" war dann erst '83, zum Glück machte Lucas sein schlichteres eigenes Ding aber das sind Details die nichts zur Sache tun hier.
+Warum startet der Flash auch die Telepathiemaschine während die Ornella auf ihm rumturnt? Das ist doch genauso blöd wie im Kinositz neben der Freundin wenn Lea neben Jabba-the-Hutt auf der Leinwand. Die knappe Muti ist so wie sich der italienische Mannfilmkostümant halt die römisch-katholische Zukunft gleich Opernvergangenheit vorstellt (think Fellini, Zeffirelli). Die noch knappere Prinzessin Lea in "Return" war dann erst '83, zum Glück machte Lucas sein schlichteres eigenes Designding aber das sind Details die nichts weiter zur Sache tun hier, früher war halt mehr Lametta.
 
-Aber man darf es wohl auch bei den 6% noch immer geil finden wenn Dr. Hans Zarkov (gespielt vom grandiosen Topol) einen Code mit den "Seaman Prime Numbers" (oder Zeeman?) knackt. Oder ist ein Chat mit Claude über  die Riemann Primzahlen auch Microcheating? Während Orkane und Stürme jetzt männlich sind, wird die KI wohl nie einen weiblichen Namen bekommen.
+Aber man darf es wohl auch bei den 6% noch immer geil finden wenn Dr. Hans Zarkov (gespielt vom grandiosen Topol) einen Code mit den "Seaman Prime Numbers" (oder Zeeman?) knackt. Oder ist ein Chat mit Claude über  die Riemann Primzahlen auch Microcheating? Während grosse Orkane und Stürme jetzt männlich sind, wird die grosse KI wohl nie einen weiblichen Namen bekommen.
 
 ### Krypto
 
