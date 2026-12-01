@@ -7,6 +7,16 @@ categories: Crônica
 
 ## Assortment 30.Nov26
 
+### Keep It Simple!
+
+Auf so manchen Fall. Der Linguist weiss, dass Slowenisch objektiv komplexer ist als Italienisch, was also vergleichsweise simple ist. Für einen Oberkreiner ist Slowenisch aber easy, Italienisch kann ihm schwer fallen.
+
+Easy Sachen sind tendenziell schon alle geklärt. Die muss keiner simple machen. Und manche Sachen sind einfach deswegen schwer, weil sie objektiv komplex sind.
+
+In Europa haben wir uns die Sache, unter dem halblustigen Motto "keep it simple", zu leicht gemacht. Jetzt hamma die Inflation.
+
+Simple vs Easy. Hätt ma den alten Stiefel auch wieder mal ausgeführt.
+
 ### Spanien
 
 Verteilung der Wählerstimmen
@@ -24,9 +34,9 @@ Ich weiss schon, diese Zweitgeborenen aus der Extremadura, die tun gern Conquist
 
 ### Induktion
 
-Die LLMs betreiben induktives Denken. Keine kühnen Vermutungen sondern der wahrscheinlichste Schluss. Wahrscheinlichkeit definiert als relative Anzahl, als Häufigkeit im Datensample.
+Die LLMs betreiben induktives Denken. Keine kühnen Vermutungen sondern der wahrscheinlichste Schluss. Wahrscheinlichkeit definiert als relative Anzahl, als Häufigkeit im Datensample. Induktion ist Stochastic Parrots.
 
-Die LLMs haben die Regeln der Sprache irgendwie implizit inhaliert. Ich will die Gültigkeit des induktiven Schlusses, insofern er von einem Menschen gezogen wird, auf jene Probleme beschränken, die der jeweilige Mensch in seiner Umgangssprache formulieren kann. Die verbale Sprache, das persönliche Gespräch, ist zentral.
+Die LLMs haben die Regeln der Sprache irgendwie implizit inhaliert. Ich will die Gültigkeit des induktiven Schlusses, insofern er von einem Menschen gezogen wird, auf jene Probleme beschränken, die der jeweilige Mensch in seiner Umgangssprache formulieren kann. Die verbale Sprache, das persönliche Gespräch, der Papagei ist zentral.
 
 Die Umgangssprache enthält Weisheit, es ist der Common Sense, Eingebungen des Medizinmanns fallen nicht darunter, hier hat die Postmoderne (der Dekonstruktivismus) recht dass Sprache oft zum verhexen missbraucht wird, das ist aber nicht Umgangssprache.
 
@@ -34,7 +44,7 @@ Darum stellt trotz Allem im Falle der Umgangssprache der induktive Schluss eine 
 
 Von den induktiv gewonnenen Wahrheiten kann ich nur wollen, dass sie von niemandem verleugnet werden.
 
-Sobald es um nichtverbale Erkenntnis geht, es also etwa über das Innere der Naturerscheinungen geht, es also um wissenschaftliche Erkenntnis geht, bestehe ich auf kühne Vermutungen und deren Überprüfung in der Natur.
+Sobald es um nichtverbale Erkenntnis geht, es also etwa über das Innere der Naturerscheinungen geht, es also um wissenschaftliche Erkenntnis geht, bestehe ich auf kühne Vermutungen und deren Überprüfung in der Natur. Tastende Deduktion. Widersprüchesuchend, -aushaltend.
 
 Von den wissenschaftlich gewonnenen Wahrheiten kann ich nur wollen, dass sie von jedem vertreten werden.
 
@@ -177,9 +187,11 @@ Wiewohl es traurig ist, dass es bei uns kaum mehr Schuster gibt, geh ich doch zu
 
 Wenns darum geht Lösungen zu finden ist Pluralismus angesagt. Das ist bei Riemann aber nicht der Fall. Wenns darum geht Fehler in vorhandenen Beweisketten zu finden ist eine zentrale globale Steuerung angesagt. Das ist bei Riemann der Fall. Nicht internationale Treffen an einem gemeinsamen Ort sondern internationale Verortung mit einem gemeinsamen Ziel.
 
-Zur Physik: Niemand weiss ob und wann die zukünftigen (nicht LLMs sondern) "Physics-Informed Neural Networks" neue Steleratoren vorschlagen.  Die gilt es dann zu prüfen. Sobald also die KI auch die Physik übernimmt, würd ich beim Thema Kernfusion dasselbe vorschlagen: eine Nobel-UNO mit Durchgriffsrecht und -möglichkeit. Kein Hobbymaxxing von zig lokalen Modellierungen auf Steuerkosten.
+Zur Physik: Niemand weiss ob und wann die zukünftigen (nicht LLMs sondern) "non-agentic Physics-Informed Neural Networks" neue Steleratoren vorschlagen.  Die gilt es dann zu prüfen. Sobald also die KI auch die Physik übernimmt, würd ich beim Thema Kernfusion dasselbe vorschlagen: eine Nobel-UNO mit Durchgriffsrecht und -möglichkeit. Kein Hobbymaxxing von zig lokalen Modellierungen auf Steuerkosten.
 
 Wer einen Forschungsantrag stellt mit Argument "relevant Kernfusion", wird sofort Bountyhunter der UNO-zwangskoordinierten Suche der Fehler ("dead or alive") in jener einen Simulation mit den meisten Papiergigawatten per Papierdollar. Meinetwegen zwei Modelle im IronFuse Contest.
+
+Fusion soll wohl schon praktisch möglich sein, mit einer Menge Atombomben in der Erde zum Zünden. Es kostet $$ und ist politisch umstritten. Sobald's um $$ geht wird's politisch und daher wird KI in einer Demokratie (wie wir sie kennen) für Physik nie ganz am letzten Steuerknüppel sitzen.
 
 Terry Tao mit Riemann beginnt schon zu koordinieren. Hat die Physik einen Terry Tao? Ich seh keinen. Damit ist auch klar dass der nächste Physiknobelpreis an einen coolen  Plasmaphysiker gehen wird, Format Startupprofessor Ken Ono. Mit Ernst Happel als Trainer laufen die Burschen im Takt, Rehakles und die Griechen, Greenspan in der Fed. Richard Feynman, Hans Bethe schauts oba!
 
