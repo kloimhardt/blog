@@ -9,7 +9,7 @@ categories: Crônica
 
 ### Keep It Simple!
 
-Auf so manchen Fall. Der Linguist weiss, dass Slowenisch objektiv komplexer ist als Italienisch, was also vergleichsweise simple ist. Für einen Oberkreiner ist Slowenisch aber easy, Italienisch kann ihm schwer fallen.
+Auf so manchen Fall. Der Linguist weiss, dass Slowenisch objektiv komplexer ist als Italienisch, was also vergleichsweise simple ist. Für einen Oberkrainer ist Slowenisch aber easy, hingegen kann Italienisch schwer fallen in Alta Carniola.
 
 Easy Sachen sind tendenziell schon alle geklärt. Die muss keiner simple machen. Und manche Sachen sind einfach deswegen schwer, weil sie objektiv komplex sind.
 
