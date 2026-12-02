@@ -5,6 +5,24 @@ date:   2026-11-19 06:00:00 +0100
 categories: Crônica
 ---
 
+## Assortment 2.Dez26
+
+### Claude Fable vs. Mistral KI
+
+Es gibt wohl Leute die vor ein paar Monaten ein LMM ausprobiert haben und nicht beeindruckt waren. Zurecht. Nur: die Welt ist seit Oktober in einer neuen Epoche. Jede frühere Erfahrung mit KI ist obsolet.
+
+Claude Fable ist eine "allgemeine Intelligenz", eine andere Liga. Wir sind nur mehr die zweitintelligenteste Spezies das Planeten. Und: soweit ich weiss ist das europäische Mistral gar nicht mehr an einer "allgemeinen Intelligenz" interessiert, die haben diesbezüglich die Fahnen schon gestrichen, was gar nicht schlecht sein muss sich zu spezialisieren, weil weniger Fragen zu Alignment, weil Stromsparender.
+
+Also, wer jetzt Mistral verwendet oder Claude nur von vor ein paar Monaten kennt, von dem kann ich nur wollen dass er jetzt seine Meinung dahin abändert dass es eine allgemeine Intelligenz auf dieser Erde gibt die alles besser kann was ein Mensch mit einem Computer je machen konnte. Es ist nur eine Frage der $$ ob Claude Fable auch tatsächlich macht. Und bei $$ wird's menschlich.
+
+### Dunkle Materie
+
+Wolfram zu Keating, Min 52:45: "If you look for the fluid that is heat you won't find it, I think if you look for the particles that are dark matter, I don't think you'll find them."
+
+Vielleicht ist dunkle Materie wirklich nur der Effekt eines diskreten Raums. Wolfram glaubt das, weil er kontinuierliche Realzahlen sowieso nicht mag, gehen ja nicht am Computer.
+
+Was den Raum betrifft, so mag ich Realzahlen. Mir wär es sehr recht, wenn sich eine Erklärung der dunklen Materie findet, die den Raum vorerst kontinuierlich lässt. Die prinzipiellen Effekte eines etwaigen diskreten Raums sollten prinzipiell unbeobachtbar sein, so wie die überlagerte Katze in der Box. So kann  das Universum seine grundlegenden Strukturen noch abändern und durchprobieren ohne sich schon jetzt festzulegen.
+
 ## Assortment 30.Nov26
 
 ### Keep It Simple!
