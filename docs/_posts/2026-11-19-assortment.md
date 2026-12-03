@@ -7,6 +7,34 @@ categories: Crônica
 
 ## Assortment 2.Dez26
 
+### Ursache und Wirkung
+
+Newton Mechanik kennt keine Ursache-Wirkung. Die Beschleunigung ist zahlenmässig equivalent der Kraft pro Kilo. Es ist nicht so dass die Kraft, wie Kant wohl behaupt hat, die Ursache wäre.
+
+Nun versteht kaum jemand Kant, und ich wollt wissen ob er wirklich falsch lag.
+
+Gemini meinte, ja, Kant hatte unrecht, denn die Quantenmechanik kennt den irreduziblen Zufall. Ich musste das Zauberwort "theorieimmanent" prompten um zu erfahren dass Kant auch nach der nur klassischen Sicht im Unrecht bleibt. Er hätte es laut KI wissen können.
+
+[Terry Tao](https://republicans-science.house.gov/_cache/files/1/b/1b0cdc7a-f8cc-42d9-86d3-d1f8baab5d6e/036E778520799175D9D726532D2871C0BDEB25B2B1CEC91EA5B9E3A98E4BA74B.dr.-tao-witness-testimony.pdf): "But for tasks that ... involve the messiness of real-world data, AI may take dangerous shortcuts when used
+blindly. There are many known cases where AI tools have gamed or hacked reward metrics ... in order to achieve its assigned goals."
+
+In der Tat, Kants Texte sind "messy real world data", die "assigned goal" der KI ist recht zu geben und der "shortcut" war die nichtimmanente 200 Jahre jüngere Theorie.
+
+Dass Kant so messy geschrieben hat war kein Dienst an der Aufklärung und so bleibt mir ein ewiger Rest an Zweifel was er mit Ursache-Wirkung tatsächlich gemeint haben könnte. Die Neukantianer wie Cassierer hab ich nicht gelesen, stecke bei Schopenhauer fest.
+
+### Die fundamentale Tabelle
+
+A discussion with Gemini maps four thinkers cleanly across two fundamental questions: What is at the bottom? and Does reality unfold in real time, or does everything exist timelessly?
+
+|           | Timeless Totality (All possibilities exist at once; time is an illusion)   | Active Process (Only the unfolding present is real; the future is open) |
+|---------|--------|--------|
+| Physics / Matter at the Bottom | David Deutsch (Quantum Multiverse: all physically allowed branches exist timelessly) | Lee Smolin (One singular universe evolving through fundamental time and causal steps) |
+| Information / Mind at the Bottom | Stephen Wolfram (The Ruliad: all computational rules exist timelessly) |
+Federico Faggin (Conscious quantum fields creating shared spacetime through free-will choices)
+ |
+
+Alle sind sich einig, dass unsere "clock time" emergent ist. Na dann. Ich mag Faggin.
+
 ### Claude Fable vs. Mistral KI
 
 Es gibt wohl Leute die vor ein paar Monaten ein LMM ausprobiert haben und nicht beeindruckt waren. Zurecht. Nur: die Welt ist seit Oktober in einer neuen Epoche. Jede frühere Erfahrung mit KI ist obsolet.
