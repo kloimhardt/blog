@@ -7,6 +7,20 @@ categories: Crônica
 
 ## Assortment 4.Dez26
 
+### Österreich
+
+ist manifestes objektives Wissen. Nur ein gelernter Österreicher ist ein echter Österreicher. Und niemand Einzelner allein weiss warum dieses Land funktioniert, nur in Summe weiss hi und da einer was.
+
+Keiner kann entscheiden Österreicher zu sein, Österreicher lernt man, das ist Fakt. Jeder Mensch kann das, mancher mit Talent wird sich leichter tun, wie's halt so ist, beim objektiven Wissen.
+
+You do not learn it, you are being learnt. Es ist wie Hypnose, die geht auch nur bei denen die sich nicht wehren. Es ist bei weitem nicht nur eine schöne Erfahrung. By a wide margin, that is.
+
+Kann die KI jemals erfassen wie man ein echter Österreicher ist? Das Lachen der klingenden Bierkrüge ist die Antwort: das ist alles allzu menschlich.
+
+### Das Engländer Team
+
+übernimmt das altehrwürdige Pfudel, die Gastgärten sind in Sichtweite, der Pfudel hat seit den Verkehrsinseln den weitaus besseren. Das muss was werden!
+
 ### Stuttgart vs. Berlin
 
 Digitale Souveränität beginnt mit Ablösung der Excel-Sheets in den Ämtern. Es gibt dafür zwei Systeme: 1) LibreOffice/Collabra aus Berlin und 2) Euro-Office/Nextcloud aus Stuttgart. Das System Berlin ist 30 Jahre alt und kann viel ist aber schwerfällig, das System Stuttgart ist jünger aber bedarf weniger Rechenleistung sodass alle Rechnungen im Browser laufen.
@@ -30,7 +44,7 @@ In der Tat, Kants Texte sind "messy real world data", die "assigned goal" der KI
 
 Die KI hat im ersten Anlauf den edge-case des Modells ausgenutzt um ihr Ziel zu erreichen. Wenn wir Menschen unsere Fragen nicht zusätzlich schon mit den bekannt unnützen Antworten versehen, werden wir nix Neues erfahren. Um verstanden zu werden, müssen wir uns selbst verstehen.
 
-Was ist wenn der promptende Mensch nach einer KI Katastrophe sagt "melde gehorsamst ich bin bled"? So wie der Jensen  Nvidiameister nie nix weiss von Chips in China. Was ist wenn dieser Mensch ein opportunistischer Manipulierer ist der ein Leben lang nix anderes getan hat als mit messy Prompts auch ohne KI Edgecases zu suchen?
+Was ist wenn der promptende Mensch nach einer KI Katastrophe sagt "melde gehorsamst ich bin bled"? So wie der JenseNvidiameister nie nix weiss von Chips in China. Was ist wenn dieser Mensch ein opportunistischer Manipulierer ist der ein Leben lang nix anderes getan hat als mit messy Prompts auch ohne KI Edgecases zu suchen?
 
 Kant war kein Opportunist aber dass er so messy geschrieben hat war kein Dienst an der Aufklärung. Und so bleibt mir ein ewiger Rest an Zweifel was er mit Ursache-Wirkung tatsächlich gemeint haben könnte. Die Neukantianer wie Cassierer hab ich nicht gelesen, stecke bei Schopenhauer fest.
 
