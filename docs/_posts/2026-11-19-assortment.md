@@ -7,6 +7,18 @@ categories: Crônica
 
 ## Assortment 4.Dez26
 
+### QuickJS
+
+[QuickJS](https://quickjs-ng.github.io/quickjs/diff#cross-platform-support)  ist ein JavaScript Interpreter aus "just a few C files" und generiert Executables von bloss ein paar hundert K.
+
+Ich werd wohl auf meinem alten Mac nie dazukommen mit dem [zig-lang](https://ziglang.org/) "drop-in C/C++ compiler that supports cross-compilation out of the box" das QuickJS  für Linux und Windows zu builden.
+
+[Bun](https://bun.com/) mit 100MB (inclusive dem TCC Tiny C Compiler) wird für mich immer mehr können und klein genug bleiben.
+
+In jedem Fall übersetzt [Squint](https://github.com/squint-cljs/squint) mein Lisp/Clojure nach JS.
+
+Danke an Fabrice Bellard für beides: TCC + QuickJS.
+
 ### Österreich
 
 ist manifestes objektives Wissen. Nur ein gelernter Österreicher ist ein echter Österreicher. Und niemand Einzelner allein weiss warum dieses Land funktioniert, nur in Summe weiss hi und da einer was.
@@ -19,7 +31,7 @@ Kann die KI jemals erfassen wie man ein echter Österreicher ist? Das Lachen der
 
 ### Das Engländer Team
 
-übernimmt das altehrwürdige Pfudel, die Gastgärten sind in Sichtweite, der Pfudel hat seit den Verkehrsinseln den weitaus besseren. Das muss was werden!
+übernimmt das altehrwürdige Pfudel ums Engländereck, die Gastgärten sind in gegenseitiger Sichtweite, der Pfudel hat seit den Verkehrsinseln den weitaus besseren. Das muss was werden!
 
 ### Stuttgart vs. Berlin
 
@@ -27,7 +39,7 @@ Digitale Souveränität beginnt mit Ablösung der Excel-Sheets in den Ämtern. E
 
 Die Preussen beharren darauf, dass ihr System die Sheets im offensten aller Dateiformate schreibt und monieren dass Stuttgart das Microsoft XLSX Format verwendet. XLSX dürfe unter keinen Umständen Erstsprache sein, so Berlin. Die Stuttgarter aber werden unabhängig gerade mithilfe der XLSX Sprache die nunmal alle Welt verwendet.
 
-In diesem Fall bin ich gegen preussischen Gründlichkeit. Dieser Dünkel, dieser alte Zopf bremst Europa auf dem wichtigen Weg der Souveränität. Hier hilft schwäbische Bescheidenheit und Sparsamkeit. Nextcloud-Office ist (etwas versteckt in "Assets") zum [Download bereit](https://github.com/nextcloud-releases/Office-DesktopEditors/releases)
+In diesem Fall bin ich gegen preussische Gründlichkeit. Dieser Dünkel, dieser alte Zopf bremst Europa auf dem wichtigen Weg der Souveränität. Hier hilft schwäbische Bescheidenheit und Sparsamkeit. Nextcloud-Office ist (etwas versteckt in "Assets") zum [Download bereit](https://github.com/nextcloud-releases/Office-DesktopEditors/releases).
 
 ## Assortment 2.Dez26
 
@@ -55,19 +67,17 @@ A discussion with Gemini maps four thinkers cleanly across two fundamental quest
 |           | Timeless Totality (All possibilities exist at once; time is an illusion)   | Active Process (Only the unfolding present is real; the future is open) |
 |---------|--------|--------|
 | Physics / Matter at the Bottom | David Deutsch (Quantum Multiverse: all physically allowed branches exist timelessly) | Lee Smolin (One singular universe evolving through fundamental time and causal steps) |
-| Information / Mind at the Bottom | Stephen Wolfram (The Ruliad: all computational rules exist timelessly) |
-Federico Faggin (Conscious quantum fields creating shared spacetime through free-will choices)
- |
+| Information / Mind at the Bottom | Stephen Wolfram (The Ruliad: all computational rules exist timelessly) | Federico Faggin (Conscious quantum fields creating shared spacetime through free-will choices) |
 
 Alle sind sich einig, dass unsere "clock time" emergent ist. Na dann. Ich mag Faggin.
 
 ### Claude Fable vs. Mistral KI
 
-Es gibt wohl Leute die vor ein paar Monaten ein LMM ausprobiert haben und nicht beeindruckt waren. Zurecht. Nur: die Welt ist seit Oktober in einer neuen Epoche. Jede frühere Erfahrung mit KI ist obsolet.
+Es gibt wohl Leute die vor ein paar Monaten ein LLM ausprobiert haben und nicht beeindruckt waren. Zurecht. Nur: die Welt ist seit Oktober in einer neuen Epoche. Jede frühere Erfahrung mit KI ist obsolet.
 
 Claude Fable ist eine "allgemeine Intelligenz", eine andere Liga. Wir sind nur mehr die zweitintelligenteste Spezies das Planeten. Und: soweit ich weiss ist das europäische Mistral gar nicht mehr an einer "allgemeinen Intelligenz" interessiert, die haben diesbezüglich die Fahnen schon gestrichen, was gar nicht schlecht sein muss sich zu spezialisieren, weil weniger Fragen zu Alignment, weil Stromsparender.
 
-Also, wer jetzt Mistral verwendet oder Claude nur von vor ein paar Monaten kennt, von dem kann ich nur wollen dass er jetzt seine Meinung dahin abändert dass es eine allgemeine Intelligenz auf dieser Erde gibt die alles besser kann was ein Mensch mit einem Computer je machen konnte. Es ist nur eine Frage der $$ ob Claude Fable auch tatsächlich macht. Und bei $$ wird's menschlich.
+Also, wer jetzt Mistral verwendet oder Claude nur von vor ein paar Monaten kennt, von dem kann ich nur wollen dass er jetzt seine Meinung dahin abändert dass es eine allgemeine Intelligenz auf dieser Erde gibt die alles besser kann was ein Mensch mit einem Computer je machen konnte. Es ist nur eine Frage der Dollar ob Claude Fable auch tatsächlich macht. Und bei Dollar wird's menschlich.
 
 ### Dunkle Materie
 
@@ -164,13 +174,13 @@ Der Standard springt natürlich auf: der Standard berichtet dass der Guardian be
 
 > Einer, der mit Andeutungen auf seinem Blog darauf aufmerksam machte, ist der Computerwissenschafter Scott Aaronson. Er deutete an, dass KI-Labore auf einigen "Bombshells" sitzen – auf sensationellen Entdeckungen, und bezog sich dabei offenbar auf Verschlüsselung. Könnte das den Internetverkehr unsicher machen? Diese Möglichkeit deuten Nature und der Guardian an.
 
-Dieser Artikel ist am 28.11. der Rubrik Wissenschaft->KI
+Dieser Artikel ist am 28.11. in der Rubrik Wissenschaft->KI.
 
 Nochmal:
 
 > will not lead to imminent danger for any current deployed cryptosystems.
 
-Ps. drei Tage nach diesem Post, also am 1.12, wird der Standard in der Rubrik Web->Netzpolitik->ITSecurity (und nicht Wissenschaft) schreiben: "Viel Aufregung um reichlich wenig: KI findet theoretische Schwächen bei Verschlüsselung". Es gab keine Aufregung, der Standard war zu aufgeregt.
+Ps. drei Tage nach diesem Post, also am 1.12, wird der Standard in der Rubrik Web->Netzpolitik->ITSecurity (und nicht Wissenschaft) schreiben: "Viel Aufregung um reichlich wenig: KI findet theoretische Schwächen bei Verschlüsselung". Es gab nie eine Aufregung, der Standard war zu aufgeregt.
 
 Standard-Message: in der Wissenschaft wird spekuliert, die Fakten sind in der Politik. Ich unterstell dem Standard dass er meint, "in der linken Politik". Egal wie, der Standard liegt in dem Fall sowieso komplett daneben.
 
