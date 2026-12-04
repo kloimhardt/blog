@@ -5,22 +5,34 @@ date:   2026-11-19 06:00:00 +0100
 categories: Crônica
 ---
 
+## Assortment 4.Dez26
+
+### Stuttgart vs. Berlin
+
+Digitale Souveränität beginnt mit Ablösung der Excel-Sheets in den Ämtern. Es gibt dafür zwei Systeme: 1) LibreOffice/Collabra aus Berlin und 2) Euro-Office/Nextcloud aus Stuttgart. Das System Berlin ist 30 Jahre alt und kann viel ist aber schwerfällig, das System Stuttgart ist jünger aber bedarf weniger Rechenleistung sodass alle Rechnungen im Browser laufen.
+
+Die Preussen beharren darauf, dass ihr System die Sheets im offensten aller Dateiformate schreibt und monieren dass Stuttgart das Microsoft XLSX Format verwendet. XLSX dürfe unter keinen Umständen Erstsprache sein, so Berlin. Die Stuttgarter aber werden unabhängig gerade mithilfe der XLSX Sprache die nunmal alle Welt verwendet.
+
+In diesem Fall bin ich gegen preussischen Gründlichkeit. Dieser Dünkel, dieser alte Zopf bremst Europa auf dem wichtigen Weg der Souveränität. Hier hilft schwäbische Bescheidenheit und Sparsamkeit. Nextcloud-Office ist (etwas versteckt in "Assets") zum [Download bereit](https://github.com/nextcloud-releases/Office-DesktopEditors/releases)
+
 ## Assortment 2.Dez26
 
 ### Ursache und Wirkung
 
 Newton Mechanik kennt keine Ursache-Wirkung. Die Beschleunigung ist zahlenmässig equivalent der Kraft pro Kilo. Es ist nicht so dass die Kraft, wie Kant wohl behaupt hat, die Ursache wäre.
 
-Nun versteht kaum jemand Kant, und ich wollt wissen ob er wirklich falsch lag.
-
-Gemini meinte, ja, Kant hatte unrecht, denn die Quantenmechanik kennt den irreduziblen Zufall. Ich musste das Zauberwort "theorieimmanent" prompten um zu erfahren dass Kant auch nach der nur klassischen Sicht im Unrecht bleibt. Er hätte es laut KI wissen können.
+Nun versteht kaum jemand Kant, und ich wollt wissen ob er wirklich falsch lag. Gemini meinte auf Anfrage, ja, Kant hatte unrecht, denn die Quantenmechanik kennt den irreduziblen Zufall.
 
 [Terry Tao](https://republicans-science.house.gov/_cache/files/1/b/1b0cdc7a-f8cc-42d9-86d3-d1f8baab5d6e/036E778520799175D9D726532D2871C0BDEB25B2B1CEC91EA5B9E3A98E4BA74B.dr.-tao-witness-testimony.pdf): "But for tasks that ... involve the messiness of real-world data, AI may take dangerous shortcuts when used
 blindly. There are many known cases where AI tools have gamed or hacked reward metrics ... in order to achieve its assigned goals."
 
-In der Tat, Kants Texte sind "messy real world data", die "assigned goal" der KI ist recht zu geben und der "shortcut" war die nichtimmanente 200 Jahre jüngere Theorie.
+In der Tat, Kants Texte sind "messy real world data", die "assigned goal" der KI ist (nicht Kant sondern mir) recht zu geben und der "shortcut" war die nichtimmanente 200 Jahre jüngere Theorie. Ich musste das Zauberwort "theorieimmanent" prompten um zu erfahren dass Kant auch nach der nur klassischen Sicht im Unrecht bleibt.
 
-Dass Kant so messy geschrieben hat war kein Dienst an der Aufklärung und so bleibt mir ein ewiger Rest an Zweifel was er mit Ursache-Wirkung tatsächlich gemeint haben könnte. Die Neukantianer wie Cassierer hab ich nicht gelesen, stecke bei Schopenhauer fest.
+Die KI hat im ersten Anlauf den edge-case des Modells ausgenutzt um ihr Ziel zu erreichen. Wenn wir Menschen unsere Fragen nicht zusätzlich schon mit den bekannt unnützen Antworten versehen, werden wir nix Neues erfahren. Um verstanden zu werden, müssen wir uns selbst verstehen.
+
+Was ist wenn der promptende Mensch nach einer KI Katastrophe sagt "melde gehorsamst ich bin bled"? So wie der Jensen  Nvidiameister nie nix weiss von Chips in China. Was ist wenn dieser Mensch ein opportunistischer Manipulierer ist der ein Leben lang nix anderes getan hat als mit messy Prompts auch ohne KI Edgecases zu suchen?
+
+Kant war kein Opportunist aber dass er so messy geschrieben hat war kein Dienst an der Aufklärung. Und so bleibt mir ein ewiger Rest an Zweifel was er mit Ursache-Wirkung tatsächlich gemeint haben könnte. Die Neukantianer wie Cassierer hab ich nicht gelesen, stecke bei Schopenhauer fest.
 
 ### Die fundamentale Tabelle
 
@@ -132,15 +144,23 @@ Also, es wird Hackerangriffe geben und es wird gestohlen werden. No na net. Kein
 
 > AI labs are now sitting on one or more bombshells in that area. However, until I either see details or hear directly from someone at a lab, I feel much, much less confident about the specific nature of those bombshells.
 
-Hier wird mit dem Wort "bombshell" gespielt. Es ist eine sensationelle Entdeckung, die da kommen wird. Immer die Worte "break" und "bomb". Aber eben mit "-through" und "-shell". Säcke sind sie schon.
+Hier wird mit dem Wort "bombshell" gespielt. Es ist eine sensationelle Entdeckung, die da kommen wird. Immer die Worte "break" und "bomb". Aber eben mit "-through" und "-shell". Säcke sind sie schon. Ich denk mir dass solche sophistischen Akademikerspässchen dazu beitragen, dass die Leute Wissenschaftsskeptisch werden.
 
 Der Standard springt natürlich auf: der Standard berichtet dass der Guardian berichtet dass Aaronson berichtet dass es eine "bombshell" geben wird.
 
 > Einer, der mit Andeutungen auf seinem Blog darauf aufmerksam machte, ist der Computerwissenschafter Scott Aaronson. Er deutete an, dass KI-Labore auf einigen "Bombshells" sitzen – auf sensationellen Entdeckungen, und bezog sich dabei offenbar auf Verschlüsselung. Könnte das den Internetverkehr unsicher machen? Diese Möglichkeit deuten Nature und der Guardian an.
 
+Dieser Artikel ist am 28.11. der Rubrik Wissenschaft->KI
+
 Nochmal:
 
 > will not lead to imminent danger for any current deployed cryptosystems.
+
+Ps. drei Tage nach diesem Post, also am 1.12, wird der Standard in der Rubrik Web->Netzpolitik->ITSecurity (und nicht Wissenschaft) schreiben: "Viel Aufregung um reichlich wenig: KI findet theoretische Schwächen bei Verschlüsselung". Es gab keine Aufregung, der Standard war zu aufgeregt.
+
+Standard-Message: in der Wissenschaft wird spekuliert, die Fakten sind in der Politik. Ich unterstell dem Standard dass er meint, "in der linken Politik". Egal wie, der Standard liegt in dem Fall sowieso komplett daneben.
+
+PPs. am 3.12. Artikel "Signifikante Bedrohung". NSA drängt auf Post-Quantum.
 
 ## Assortment 26.Nov26
 
@@ -201,6 +221,8 @@ Oder Paraphrase Mario Dragi: "Within our mandate, the EU is ready to do whatever
 ### [Meine Blöcke, clj-tiles](https://kloimhardt.github.io/cljtiles.html?page=FDG001)
 
 Ich weiss jetzt was die sind, was die Blöcke sind, aber erst seit Oktober sind. Physics-informed Math. Physikinformierte Mathematik. Denn Mathematik ist, und zwar seit Oktober, das Finden der besten Erklärung für einen computergeführten Beweis. Und die beste Erklärung ist das graphische Zusammenbaun aus einer handvoll von Elementarblöcken.
+
+Den Titel für meine neue Arbeit hab ich schon: "Enjoyable Formalization since 2021, Thermodynamics with clj-tiles."
 
 ### Berliner Linksabgeordnete Vanessa Emde
 
