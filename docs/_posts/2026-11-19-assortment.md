@@ -7,6 +7,22 @@ categories: Crônica
 
 ## Assortment 4.Dez26
 
+### Ken Ono
+
+[London Institute Video, minute 43:45](https://www.youtube.com/watch?v=m_3qW6XCx8I) "using formalized math as proof tools, because you can almost click and drag things."
+
+Click and Drag. Der Mann hat Ahnung wie man leicht an [meinem eigenen Tutorial sieht](https://kloimhardt.github.io/blog/software/2023/03/16/competence-comprehesion-2.html).
+
+"My company has not made a 500 Mio dollar model. Make no mistake. Do not mix us up with that." Nicht anthropic.com sondern axiommath.ai Europa, das ist der Weg!
+
+"We are in the formalization business".
+
+"The time is coming where some [foundational AI] companies have to become profitable and I do not think that anybody in this room [i.e. mathematicians] is going to be the source of that profit. Where do we recover as a community maybe next march? I want to be very much a part of that".
+
+Er sagt also dass die KI Blase platzen wird und dabei dann einige draufzahlen werden. So wie Europa draufzahlen wird. Und er will Teil der Erholung sein, mit Formalisierung und keine 500Mio Modellen. Das ist der Weg!
+
+Ich muss mal "The man who knew infinity" anschauen.
+
 ### [SAIR challenge](https://terrytao.wordpress.com/2026/12/04/new-sair-competition-the-understanding-challenge/)
 
 Terry Tao macht tatsächlich den IronChef (naja fast) so wie unten im Scherz vorgeschlagen.
@@ -17,13 +33,13 @@ Laravel, ein Web-Framework, war bisher Synonym für die Programmiersprache PHP. 
 
 Laravel gibt's seit 1. Dezember auch für Rust und Go, innerhalb von ein paar Wochen KI generiert. Greene sagt auf Youtube dass er Stringtheorie sofort aufgeben wird sobald sie nichts mehr taugt.
 
-Beide beteuern, dass sie natürlich PHP bzw. String weiter betreiben werden. Und merken an, dass es nie um PHP oder Sting ging, sondern um höhere Konzepte.
+Beide beteuern, dass sie natürlich PHP bzw. String weiter betreiben werden. Und merken an, dass es nie um PHP oder String ging, sondern um höhere Konzepte.
 
 Es gibt alte Landkarten da ist das Paradies noch physisch im Osten eingezeichnet. Das hat man weiter und weiter ins Abstrakte verschieben müssen, so weit weg bis wir nach vielen Hexenverbrennungen das Paradies in uns selbst entdecken mussten.
 
-Die Torpfosten werden grad wieder versetzt. Die Menschen, wie sie halt sind, werden an den alten Platzen bleiben, keinen Halt mehr finden (weil kein Pfosten) und das machen was sie immer machen: Schuldige suchen. Die Hexe ist dann schnell gefunden und auch der Teufel an der Wand. Die KI und der KI-Slop.
+Die Torpfosten werden grad wieder versetzt. Die Menschen, wie sie halt sind, werden an den alten Plätzen bleiben, keinen Halt mehr finden (weil kein Pfosten) und das machen was sie immer machen: Schuldige suchen. Die Hexe ist dann schnell gefunden und auch der Teufel an der Wand. Die KI und der KI-Slop.
 
-Ich hoff ich werd mich nie an einer Hexenjagd gegen KI beteiligen. Laravel und Greene sind neue Vorbilder, auch wenn sie im Moment wie Windbeutel dastehen. Die Tür ist aus den Angeln. Fixe Ideen machen keinen Sinn.
+Ich hoff ich werd mich nie an einer Hexenjagd gegen KI beteiligen sondern einfach selber der Pfosten sein. Laravel und Greene sind neue Vorbilder, auch wenn sie im Moment wie Windbeutel dastehen. Die Tür ist aus den Angeln. Fixe Ideen machen keinen Sinn.
 
 ### QuickJS
 
@@ -45,7 +61,7 @@ Keiner kann entscheiden Österreicher zu sein, Österreicher lernt man, das ist 
 
 You do not learn it, you are being learnt. Es ist wie Hypnose, die geht auch nur bei denen die sich nicht wehren. Es ist bei weitem nicht nur eine schöne Erfahrung. By a wide margin, that is.
 
-Kann die KI jemals erfassen wie man ein echter Österreicher ist? Das Lachen der klingenden Bierkrüge ist die Antwort: das ist alles allzu menschlich.
+Kann die KI jemals erfassen wie man ein echter Österreicher ist? Das Lachen der klingenden Bierkrüge ist die Antwort.
 
 ### Das Engländer Team
 
