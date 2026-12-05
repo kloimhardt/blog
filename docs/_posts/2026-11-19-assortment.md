@@ -7,6 +7,24 @@ categories: Crônica
 
 ## Assortment 4.Dez26
 
+### [SAIR challenge](https://terrytao.wordpress.com/2026/12/04/new-sair-competition-the-understanding-challenge/)
+
+Terry Tao macht tatsächlich den IronChef (naja fast) so wie unten im Scherz vorgeschlagen.
+
+### Goalpost
+
+Laravel, ein Web-Framework, war bisher Synonym für die Programmiersprache PHP. Brian Greene war bisher Synonym für Stringtheorie.
+
+Laravel gibt's seit 1. Dezember auch für Rust und Go, innerhalb von ein paar Wochen KI generiert. Greene sagt auf Youtube dass er Stringtheorie sofort aufgeben wird sobald sie nichts mehr taugt.
+
+Beide beteuern, dass sie natürlich PHP bzw. String weiter betreiben werden. Und merken an, dass es nie um PHP oder Sting ging, sondern um höhere Konzepte.
+
+Es gibt alte Landkarten da ist das Paradies noch physisch im Osten eingezeichnet. Das hat man weiter und weiter ins Abstrakte verschieben müssen, so weit weg bis wir nach vielen Hexenverbrennungen das Paradies in uns selbst entdecken mussten.
+
+Die Torpfosten werden grad wieder versetzt. Die Menschen, wie sie halt sind, werden an den alten Platzen bleiben, keinen Halt mehr finden (weil kein Pfosten) und das machen was sie immer machen: Schuldige suchen. Die Hexe ist dann schnell gefunden und auch der Teufel an der Wand. Die KI und der KI-Slop.
+
+Ich hoff ich werd mich nie an einer Hexenjagd gegen KI beteiligen. Laravel und Greene sind neue Vorbilder, auch wenn sie im Moment wie Windbeutel dastehen. Die Tür ist aus den Angeln. Fixe Ideen machen keinen Sinn.
+
 ### QuickJS
 
 [QuickJS](https://quickjs-ng.github.io/quickjs/diff#cross-platform-support)  ist ein JavaScript Interpreter aus "just a few C files" und generiert Executables von bloss ein paar hundert K.
