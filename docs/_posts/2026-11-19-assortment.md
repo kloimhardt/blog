@@ -5,6 +5,16 @@ date:   2026-11-19 06:00:00 +0100
 categories: Crônica
 ---
 
+## Assortment 6.Dez26
+
+### Russian Solution
+
+The Russians say: "Oh shit, the Ukrainian soldiers in their tanks are becoming too strong for us. Let’s combat Ukrainian children in shopping centers instead".
+
+A truly Russian solution. Dodge complications. Track down a simpler way.
+
+I hate that approach.
+
 ## Assortment 4.Dez26
 
 ### Ken Ono
