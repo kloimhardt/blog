@@ -7,6 +7,32 @@ categories: Crônica
 
 ## Assortment 6.Dez26
 
+### Satya Nadella
+
+In seinem [Post](https://snscratchpad.com/posts/two-frontiers-of-intelligence/) sagt er, man soll nicht mit Kanonen auf Spatzen schiessen. (btw, mit Spatzen auf Kanonen scheissen bringt aber auch nix).
+
+> The objective is not to maximize the intelligence brought to bear on every task, but to match the right level of intelligence and effort to each task
+
+Als erstes bringt er decision models, also gute alte if-then-else Programme, Basic Programme, ich nenne sie ab jetzt SQL Programme. SQL gibt's seit ewig.
+
+> We’ve become so focused on making LLMs more capable that it’s easy to overlook the fact that many economically valuable tasks don’t require open-ended, general intelligence. Decision models are highly optimized classifiers that choose among a defined set of options in milliseconds, at a fraction of the cost of an LLM.
+
+Ich bin ein Fan der KI, genau weil sie zu mehr "Decision Models", mehr SQL Programmen führen wird. Bisher waren untere und mittlere Manager, weil sie Headcount halten wollten, nicht gewillt Tasks via SQL zu automatisieren, sie werkelten manuell mit Excel Sheets, manuelles copy-paste.
+
+Und das Senior Management war zu dumm die Middlemen zu SQL zu zwingen. Aus meiner Erfahrung hat Senior Management genau dort SQL verlangt wo's nicht geht und dort wo's ging haben die Seniors nicht hingeschaut und die Middlemen haben dort alles stillgehalten.
+
+Jetzt schreien die Seniors einfach "KI, KI, KI, Headcount runter überall". Kanonen auf Spatzen, das kapiert sogar der Senior. Und im nächsten Schritt wird man Strom sparen und auf SQL gehen. Aber ohne diesen KI Zwischenschritt, diesen KI Katalysator, dieses Seniordruckmittel KI ist das nicht gegangen bisher.
+
+Die neuen SQL Programme werden mit KI geschrieben. Dafür sind die jetzigen KI's schon komplett ausreichend, Claude, ChatGPT, Gemini. Mistral wird dort hinkommen.
+
+Die Spezifikation und Tests, das was, wo, wie, wird von Menschen vielleicht geschrieben und vielleicht gemacht aber auf jeden Fall verantwortet werden müssen. Hier werden die Middlemen versuchen sich bei den einfachen Testern abzusichern, sprich Deschek, Sündenbock. Der Versuch scheitert im Normalfall, wir haben Arbeitsrecht, dem Unterling kann die Verantwortung nur verbal aber nicht rechtlich reingschoben werden. Lawyer up with KI ist jetzt Pflicht für den Unterling. Hier freut sich auch CapGemini, Accenture, Ernst&Young als Cover your Ass des Middleman.
+
+> Competitive advantage will come from the intelligence each organization builds around those models: the evals, context, and feedback loops that no model provider can replicate. The firms that win won’t be the ones that use the most intelligence. They’ll be the ones that get the most out of it.
+
+Die Middlemen Europas werden durch die Seniors mit KI gezwungen besser zu sein.
+
+## Assortment 6.Dez26
+
 ### Konkrete Poesie
 
 war die Bewegung nach 1945 die meinte mit der durch die Nazis verhunzten deutschen Sprache kann man nix mehr sagen.
@@ -56,6 +82,8 @@ Beide beteuern, dass sie natürlich PHP bzw. String weiter betreiben werden. Und
 Es gibt alte Landkarten da ist das Paradies noch physisch im Osten eingezeichnet. Das hat man weiter und weiter ins Abstrakte verschieben müssen, so weit weg bis wir nach vielen Hexenverbrennungen das Paradies in uns selbst entdecken mussten.
 
 Die Torpfosten werden grad wieder versetzt. Die Menschen, wie sie halt sind, werden an den alten Plätzen bleiben, keinen Halt mehr finden (weil kein Pfosten) und das machen was sie immer machen: Schuldige suchen. Die Hexe ist dann schnell gefunden und auch der Teufel an der Wand. Die KI und der KI-Slop.
+
+Make no Mistake: Die Mehrheit der Menschen ist gierig, besitzt Sozialneid, ist durch Dominanzstreben gekennzeichnet.
 
 Ich hoff ich werd mich nie an einer Hexenjagd gegen KI beteiligen sondern einfach selber der Pfosten sein. In Überkompensation und wegen dieser haltlosen Menschen sag ich: Welcome, Welcome, wir schaffen das! Laravel und Greene sind neue Vorbilder, auch wenn sie im Moment gesinnungslos dastehen. Die Tür ist aus den Angeln. Fixe Ideen machen keinen Sinn.
 
@@ -367,7 +395,7 @@ Ich bin also seit Oktober Mathematiker, bin aber erst heute draufgekommen. Physi
 
 ### [IronChIF](https://intfiction.org/t/iron-chif-season-one-episode-4-vyner-vanderhumeken-vs-svlin-using-twine/82215)
 
-Die japanische Fernsehsendung "Iron Chef" übertragen auf Interactive Fiction. Zwei Autoren (diesmal für das Tool Twine/Sugarcube) schreiben innerhalb einer Woche ein Textadventure. Ein Fünfer-"panel of judges" führt in der Zeit Interviews und kommentiert Fortschritt und Technik. Einer der Autoren ist dabei der altbekannte Branchenhase mit vielen Kreationen am Buckel, der amtierende ChIF eben. Interviews/Kommentare sind schriftlich in einem einzigen Forum-Thread wo die 7 Leute reinschreiben. Es gibt auch einen zweiten Thread für die Groundlings. Sie Software selbst wird zwei Tage vor Ende publiziert zum Bewerten. Es gibt den 5er Expertenvote und den alles entscheidenden Pöbelvote.
+Die japanische Fernsehsendung "Iron Chef" übertragen auf Interactive Fiction. Zwei Autoren (diesmal für das Tool Twine/Sugarcube) schreiben innerhalb einer Woche ein Textadventure. Ein Fünfer-"panel of judges" führt in der Zeit Interviews und kommentiert Fortschritt und Technik. Einer der Autoren ist dabei der altbekannte Branchenhase mit vielen Kreationen am Buckel, der amtierende ChIF eben. Interviews/Kommentare sind schriftlich in einem einzigen Forum-Thread wo die 7 Leute reinschreiben. Es gibt auch einen zweiten Thread für die Groundlings. Die Software selbst wird zwei Tage vor Ende publiziert zum Bewerten. Es gibt den 5er Expertenvote und den alles entscheidenden Pöbelvote.
 
 Ich sehe das als Modell für Mathematiker. Die Professoren führen einen Beweis nicht mehr nur vor Publikum, die Prüflinge nicht mehr nur vor der Jury. Vorlesung und Prüfung sind Zeitgleich, die Jungen fordern den Status Quo heraus und die Alten zeigen wo der Hammer hängt. Skin in the Hunger Game, Baby!
 
