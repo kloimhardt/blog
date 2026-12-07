@@ -7,11 +7,19 @@ categories: Crônica
 
 ## Assortment 6.Dez26
 
+### Konkrete Poesie
+
+war die Bewegung nach 1945 die meinte mit der durch die Nazis verhunzten deutschen Sprache kann man nix mehr sagen.
+
+Dieser Blog versucht eine Sprache beyond AI, eine Sprache die anders ist als die papers auf OSF, Hexagon und Zenodo.
+
 ### Russian Solution
 
-The Russians say: "Oh shit, the Ukrainian soldiers in their tanks are becoming too strong for us. Let’s combat Ukrainian children in shopping centers instead".
+Problem: "Oh shit, the Ukrainian soldiers in their tanks are becoming too strong for us."
 
-A truly Russian solution. Dodge complications. Track down a simpler way.
+Solution: "Let’s fight Ukrainian children in shopping centers instead".
+
+A truly Russian solution. Dodge complications. Track down a simpler pathway.
 
 I hate that approach.
 
@@ -49,7 +57,7 @@ Es gibt alte Landkarten da ist das Paradies noch physisch im Osten eingezeichnet
 
 Die Torpfosten werden grad wieder versetzt. Die Menschen, wie sie halt sind, werden an den alten Plätzen bleiben, keinen Halt mehr finden (weil kein Pfosten) und das machen was sie immer machen: Schuldige suchen. Die Hexe ist dann schnell gefunden und auch der Teufel an der Wand. Die KI und der KI-Slop.
 
-Ich hoff ich werd mich nie an einer Hexenjagd gegen KI beteiligen sondern einfach selber der Pfosten sein. Laravel und Greene sind neue Vorbilder, auch wenn sie im Moment wie Windbeutel dastehen. Die Tür ist aus den Angeln. Fixe Ideen machen keinen Sinn.
+Ich hoff ich werd mich nie an einer Hexenjagd gegen KI beteiligen sondern einfach selber der Pfosten sein. In Überkompensation und wegen dieser haltlosen Menschen sag ich: Welcome, Welcome, wir schaffen das! Laravel und Greene sind neue Vorbilder, auch wenn sie im Moment gesinnungslos dastehen. Die Tür ist aus den Angeln. Fixe Ideen machen keinen Sinn.
 
 ### QuickJS
 
@@ -83,7 +91,7 @@ Digitale Souveränität beginnt mit Ablösung der Excel-Sheets in den Ämtern. E
 
 Die Preussen beharren darauf, dass ihr System die Sheets im offensten aller Dateiformate schreibt und monieren dass Stuttgart das Microsoft XLSX Format verwendet. XLSX dürfe unter keinen Umständen Erstsprache sein, so Berlin. Die Stuttgarter aber werden unabhängig gerade mithilfe der XLSX Sprache die nunmal alle Welt verwendet.
 
-In diesem Fall bin ich gegen preussische Gründlichkeit. Dieser Dünkel, dieser alte Zopf bremst Europa auf dem wichtigen Weg der Souveränität. Hier hilft schwäbische Bescheidenheit und Sparsamkeit. Nextcloud-Office ist (etwas versteckt in "Assets") zum [Download bereit](https://github.com/nextcloud-releases/Office-DesktopEditors/releases).
+Hier ist die Sichtweise etwas beengt aus der preussischen Optik. Dieser Dünkel, dieser alte Zopf bremst Europa auf dem wichtigen Weg der Souveränität. Hier hilft schwäbische Bescheidenheit und Sparsamkeit. Nextcloud-Office ist (etwas versteckt in "Assets") zum [Download bereit](https://github.com/nextcloud-releases/Office-DesktopEditors/releases).
 
 ## Assortment 2.Dez26
 
@@ -152,7 +160,7 @@ Verteilung der Wählerstimmen
 | 2023 | 32% | 33% |12% |
 | 2026 | 29% | 33% |16% |
 
-Im Ö1 Mittagsjournal wurde die bisherige Politik von Sanchez als "galt als Mustergültig in Migrationspolitik" bezeichnet. So ein Schmarrn, bei vielen hat das nicht gegolten, sag ich jetzt auch einfach mal so.
+Im Ö1 Mittagsjournal wurde die bisherige Politik von Sanchez als "galt als Mustergültig in Migrationspolitik" bezeichnet. So ein Schmarrn, bei vielen hat das nicht gegolten, sag ich jetzt auch einfach mal so. Mir schaut das Sanchez-Muster nach besinnunsglos aus: einfach nix tun und in die Weite Zu(kunft)schaun, Wohnraumknappheit hin oder her.
 
 Im Ö1 Frühjournal wird von "Rechtswende" gesprochen. Wo bitte? Es ist zum Auswandern. Die roten haben 4% an die blauen abgegeben. Das ist eine normale Demokratieschwankung. Fuckin 4%, Leute. Demokratie, Leute, Mitte-Rechts, Leute, nix Wende, Leute. Bei so einem Wahlergebnis in Österreich wär ich sowas von stolz auf das vernünftige Ergebnis.
 
@@ -224,9 +232,11 @@ Nochmal:
 
 > will not lead to imminent danger for any current deployed cryptosystems.
 
-Ps. drei Tage nach diesem Post, also am 1.12, wird der Standard in der Rubrik Web->Netzpolitik->ITSecurity (und nicht Wissenschaft) schreiben: "Viel Aufregung um reichlich wenig: KI findet theoretische Schwächen bei Verschlüsselung". Es gab nie eine Aufregung, der Standard war zu aufgeregt.
+Auch ich sag: alles easy, ja keine Aufregung, reguliert wurde sowieso schon immer von Haus aus, Antikaismus schürt nur Vorurteile und stärkt die Chinesen, dafür kriegen wir Applaus von der falschen Seite.
 
-Standard-Message: in der Wissenschaft wird spekuliert, die Fakten sind in der Politik. Ich unterstell dem Standard dass er meint, "in der linken Politik". Egal wie, der Standard liegt in dem Fall sowieso komplett daneben.
+Ps. drei Tage nach diesem Post, also am 1.12, wird der Standard in der Rubrik Web->Netzpolitik->ITSecurity (also nicht Wissenschaft sondern Politik) schreiben: "Viel Aufregung um reichlich wenig: KI findet theoretische Schwächen bei Verschlüsselung". Es gab nie eine Aufregung, der Standard war zu aufgeregt.
+
+Die Standard-Message scheint: in der Wissenschaft wird spekuliert, die Fakten sind in der Politik. Ich unterstell dem Standard dass er meint, "in der linken Politik".
 
 PPs. am 3.12. Artikel "Signifikante Bedrohung". NSA drängt auf Post-Quantum.
 
@@ -248,7 +258,7 @@ Und die standard Textbuchweisheit dass die Mathematik des Lorentz-relativistisch
 
 ### Einstein und SRT
 
-Es wird überhaupt viel zu wenig anerkannt dass Einstein in seiner "Elektrodynamik bewegter Körper" zur Erklärung der Lorentz-Transformation das Licht grad nicht als elektromagntisches Feld sondern eben als Teilchen annimmt, andererseits aber zur Erklärung der Lorentz-Kraft grad das elektromagntische Feld verwendet.
+Es wird überhaupt viel zu wenig anerkannt dass Einstein in seiner "Elektrodynamik bewegter Körper" zur Erklärung der Lorentz-Transformation das Licht grad nicht als elektromagntisches Feld sondern eben als Teilchen annimmt, andererseits aber zur Erklärung der Lorentz-Kraft umgekehrt grad das elektromagntische Feld verwendet.
 
 Brian Keating meint die KI wär zu schlau für theoretische Physik. Und wirklich, dieses Vernachlässigen von Fakten, dieses Jonglieren so wie er's grad braucht macht Einstein aus. Heisenberg auch. Aber in den letzten 50 Jahren? Gab's so jemanden? Ist das noch nötig?
 
