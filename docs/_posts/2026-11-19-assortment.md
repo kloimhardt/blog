@@ -5,7 +5,23 @@ date:   2026-11-19 06:00:00 +0100
 categories: Crônica
 ---
 
-## Assortment 6.Dez26
+## Assortment 8.Dez26
+
+### Nancy Grace Roman
+
+Die Bilder aus dem All sind geil. Das Interessante ist der terrestrische [Roman Research Nexus](https://roman.science.stsci.edu/).
+
+Dieser Cloud Service stellt Jupiter Notebooks mit Python Analysetools zur Verfügung. Python ist gut. Die Datenmengen von Petabytes sind zur gross zum Runterladen, deswegen alles in einer Web page. So kann der kleine Wurschtel mitmischen.
+
+Cloud Services mit "Getting Started" "Documentation and Support" sind gut. In dem Fall ists wurscht dass die Server in den USA stehen. Klar haben die Amis dadurch alle Aktivitäten weltweit im Blick, dieses Wissen ist die wahre Macht. Sollten wir in Europa auch ausbauen, CERN-SWAN geht in die Richtung, warum ist das nicht komplett public? In der Grundlagenwissenschaft sollte der Steuerzahler nicht paranoid sein, im Gegenteil ists interessant zu wissen was die anderen interessiert.
+
+Gut dass die Server für die Nextcloud-Office in Europa stehen. In den Ämtern müssen wir Alternativen haben zu Microsoft.
+
+Cool wär ein Nextcloud-Jupyter, ein Service für Unis die sie auf eigenen Servern installieren können sodass alle denselben Workflow haben mit der Zeit. Mit einem "Publish"-Button.
+
+Auch Firmen könnten mitmischen, ich denk Cyberattacken lassen sich leichter abwenden wenn alle das gleiche System verwenden und bei Sicherheitsbedarf gemeinsam in einen Pool Einzahlen.
+
+## Assortment 7.Dez26
 
 ### Satya Nadella
 
