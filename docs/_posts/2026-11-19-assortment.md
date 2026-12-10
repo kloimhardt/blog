@@ -5,6 +5,24 @@ date:   2026-11-19 06:00:00 +0100
 categories: Crônica
 ---
 
+## Assortment 10.Dez26
+
+Die Europäische Menschenrechtskonvention hat Verfassungsrang.
+
+Artikel 3 – Verbot der Folter: "Niemand darf der Folter oder unmenschlicher oder erniedrigender Strafe oder Behandlung unterworfen werden."
+
+Das UNO Non-refoulement (französisch auszusprechen) verbietet Abschiebungen hinein in eine Foltergefahr. Non-refoulement empfiehlt eine strenge Auslegung des "Folter ... unterworfen werden" von Artikel 3.
+
+Drei Flüchtlingsgruppen (afghanischen, kubanischen und irakisch-kurdischen Bürgern) klagten gegen Polen, Lettland und Litauen wegen Pushbacks aus 2021/22 nach Belarus.
+
+Am 24.Nov gabs ein Urteil. Zeitungen berichten dass demnach Pushbacks teilweise zulässig sind wenn gegen Europa eine Weapon of Mass Migration eingesetzt wird. Im "Weapon" Fall gibt es eine Schnellmusterung für Abschiebetauglichkeit, Pushbacks von gesunden volljährigen Junggesellen sind hier erlaubt. Offensichtlich Kranke und Kinder müssen mit Begleitpersonen ins Asylverfahren genommen werden. Die Triage der Titanic.
+
+Es handelt sich um das richtungsweisende Urteil eines souveränen Europa. Eine Wert wie Non-refoulement gilt (wie auch die UNO weiss) nie absolut. Werte sind Abwägungssache.
+
+Der [Originaltext des Pushback Urteils](https://hudoc.echr.coe.int/eng?i=001-253949) ist komplett unleserlich (Beschwerden Nr. 42120/21, 42165/21 und 17764/22). Wie der orakelnde Kant tut man der Aufklärung keinen Dienst mit so einem Wust. So ein Text kann leicht zu irrationalen Schlüssen führen, wie man leicht sieht an dem was aus dem grossen Kant gemacht werden konnte.
+
+Bitte ein Beispiel nehmen am wunderschönen Text [Urteil Google vs. Oracle](https://www.supremecourt.gov/opinions/20pdf/18-956_d18f.pdf).
+
 ## Assortment 8.Dez26
 
 ### Standard Headlines
@@ -39,7 +57,7 @@ Manche sagen dass Schalentiere keine Gefühle hätten und man sie lebendig koche
 - Welche gesellschaftlichen Risiken mit dem arabischen Frühling auf uns zukommen
 - Ist unser zunehmender Ausländeranteil schuld an der gesellschaftlichen Spaltung?
 - Gerüchte um große Geheimdienst-Entdeckung zum politischen Islam
-- Eine "existenzielle Bedrohung"? Bürgerliche Welt in Aufruhr über Islamismus-Spekulationen
+- Eine "existenzielle Bedrohung"? Christdemokratische Welt in Aufruhr über Islamismus-Spekulationen
 
 ### Nancy Grace Roman
 
@@ -535,7 +553,7 @@ Kann mir jemand sagen was der Arab spring nicht einigen Familienclans sondern de
 
 Insgesamt zeigt Tapscott's Talk zumindest eines auf: zwei der grossen Fehler die wir westlichen Intellektuellen in den 10er Jahren gemacht haben, Fehler die ein Zerbrechen der EU durch den kleinen Bully Russland möglicher machen.
 
-Erstens die faktisch unzulänglich belegte Euphorie für den arabischen Raum. In 2012 völliges Verschweigen der Warnung vor Islamismus. Die Warnung war prinzipiell vorhanden seit 9/11, Islamismusgefahr hat man sehr wohl damals schon gesehen und also weggeschaut. Putin sagte sich "Hey, lass uns Aleppo bombardieren damit die Syrer migrieren, let's put their EU welcome-welcome Geschwurbel to the test".
+Erstens die faktisch unzulänglich belegte Euphorie für den arabischen Raum. In 2012 völliges Verschweigen der Warnung vor Islamismus. Die Warnung war prinzipiell vorhanden seit 9/11, Islamismusgefahr hat man sehr wohl damals schon gesehen und also weggeschaut. Putin sagte sich "Hey, lass uns Aleppo bombardieren damit die Syrer migrieren, let's put their EU welcome-welcome Geschwurbel to the test". Weapons of Mass Migration.
 
 Und zweitens der Sharingglaube an die US Softwareindustrie ohne auf eine eigene Software für die EU Verwaltung zu pochen. Putin sagt "Hey, die drohnenbomben meine Raffinerien, drosselt Starlink sonst wird's Öl um noch einiges teurer für euch Amis". Zugegeben, dass US+Russkis Buddies werden hat keiner sehen können in 2012.
 
