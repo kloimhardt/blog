@@ -5,7 +5,46 @@ date:   2026-11-19 06:00:00 +0100
 categories: Crônica
 ---
 
+## Assortment 11.Dez26
+
+### IF Forum
+
+Im Forum werden neue Spiele und Entwicklertools vorgestellt und diskutiert. Heute gab's einen Knaller:
+
+> In the public sections of the intfiction.org forum, these three things are now off-topic and banned (not even to be discussed in the off-topic category):  
+> 1. Projects that are not predominantly a work of human creativity  
+> 2. Discussion and arguments about generative AI  
+> 3. Discussion and arguments about the levels of AI usage in any project  
+
+> posts “here’s my new AI project”, it will be deleted. If they post a project without disclosing AI usage, we will assume they’re following the rules by default.
+
+Das heisst, kein Mitglied darf bei einem Poster direkt nachfragen ob das Projekt KI verwendet hat. Jeder muss annehmen dass jedes vorgestellte Projekt KI frei ist.
+
+> We will rely on the existing forum Trust Level restrictions to filter out the slop
+
+Das heisst, KI darf nur von den Forumsadministratoren geahndet werden. Das heisst KI-Slop verstecken wird leicht gemacht, denn die Moderatoren sind nur Ehrenamtlich. Das ist bewusst so um Hexenjagden zu vermeiden.
+
+> What needs to be made by a human to qualify as “human-made”? Text? Graphics? Code? Translation? Does using grammar checkers or text-to-speech disqualify a project from being human-made?  
+> We explicitly refuse to define this. Use your own discretion.
+
+Es ist wie im Büro "always business casual": Wenn du dich vorm Spiegel fragst ob das Outfit noch durchgeht, dann geht's nicht durch.
+
+> In particular, if you see something you suspect is not human-made, don’t call them out on it. Just flag it for moderator attention. 
+
+#### Edgecase: Longstanding IF Tools
+
+Es gibt eine Whitelist. [meine Ergänzungen in eckigen Klammern]
+
+> There are some tools whose maintainers now describe Claude as the real maintainer, meaning that strictly speaking those should not be allowed [to be mentioned in forum posts, Anm.]. But because of their long history in the community, and the fact that people are actively using them to create their own human-authored work, we’re going to make a special exception for them. [Announcements of] New releases of existing widely-used tools are allowed, even if they’re primarily AI-maintained, but the threads will be locked after posting.
+
+Das heisst: während vorgestellte Spiele mit jedem beliebigen Tool gemacht worden sein können, gibt's Werbung im Forum nur für ausschliesslich eine Handvoll Tools. Jemand der eine neues Tool bewerben will, muss also zuerst ein Spiel machen.
+
+Im Allgemeinen gilt, dass gute Spiele schwieriger zu machen sind als neue Tools welche aber bis jetzt schon nur dann eine Chance hatten, wenn ein wirklich gutes Spiel vorgestellt wurde. Es gab aber z.B. beim Quest-Tool den Fall, dass der Autor selbst nie ein Spiel gemacht sondern nur das Tool beworben hat. Dieser Weg ist ab heute passee, was zu verkraften ist, weil es gibt ja auch noch Reddit.
+
+Für mich heisst das (deswegen oder trotzdem) umso mehr, dass ich für meine Blöcke ein interaktives Buch schreiben muss das  besser ist als die Texte vom Sussman. Keine Kleinigkeit. Ich hab also schon mal, weil ich ja darf und kann, ein Announcement gemacht im [IntFiction-Forum für mein altes Spielchen aus 2022](https://intfiction.org/t/gamification-of-math-using-a-graphical-parser-interface/83383). Hab schon vier Herzerln!
+
 ## Assortment 10.Dez26
+
 
 ### Zork
 
@@ -27,9 +66,11 @@ Artikel 3 – Verbot der Folter: "Niemand darf der Folter oder unmenschlicher od
 
 Das UNO Non-refoulement (französisch auszusprechen) verbietet Abschiebungen hinein in eine Foltergefahr. Non-refoulement empfiehlt eine strenge Auslegung des "Folter ... unterworfen werden" von Artikel 3.
 
-Drei Flüchtlingsgruppen (afghanischen, kubanischen und irakisch-kurdischen Bürgern) klagten gegen Polen, Lettland und Litauen wegen Pushbacks aus 2021/22 nach Belarus.
+Drei Flüchtlingsgruppen (afghanische, kubanische und irakisch-kurdische Bürger) klagten gegen Polen, Lettland und Litauen wegen Pushbacks aus 2021/22 nach Belarus.
 
 Am 24.Nov gabs ein Urteil. Zeitungen berichten dass demnach Pushbacks teilweise zulässig sind wenn gegen Europa eine Weapon of Mass Migration eingesetzt wird. Im "Weapon" Fall gibt es eine Schnellmusterung für Abschiebetauglichkeit, Pushbacks von gesunden volljährigen Junggesellen sind hier erlaubt. Offensichtlich Kranke und Kinder müssen mit Begleitpersonen ins Asylverfahren genommen werden. Die Triage der Titanic.
+
+Detail: falls es der Geselle irgendwie auf polnischen Boden schafft, muss asylmässig verfahren werden. Aus dem Rettungsboot darf, einfach so, keiner mehr geworfen werden. (hier beginn ich Meloni in Albanien zu verstehen).
 
 Es handelt sich um das richtungsweisende Urteil eines souveränen Europa. Eine Wert wie Non-refoulement gilt (wie auch die UNO weiss) nie absolut. Werte sind Abwägungssache.
 
@@ -294,7 +335,7 @@ Von den wissenschaftlich gewonnenen Wahrheiten kann ich nur wollen, dass sie von
 
 Es ist der freie Wille der sich einem Protokoll unterwirft.
 
-Wissenschaft will wissen wie Gott denkt, Induktion will nicht wissen wo das CO2 von meiner Gastherme hingeht (was ich nicht weiss, macht mich nicht heiss).
+Wissenschaft will wissen wie Gott denkt, sie sucht die Paradoxie. Induktion will nicht wissen wo das CO2 von meiner Gastherme hingeht, Motto: was ich nicht weiss, macht mich nicht heiss.
 
 Die Induktion ist der Ausdruck einer Menge von Fakten, die Wissenschaft ist die Erklärung dieser Fakten. Ich kann nur wollen dass Induktion von niemandem verleugnet und Wissenschaft von jedem vertreten wird.
 
