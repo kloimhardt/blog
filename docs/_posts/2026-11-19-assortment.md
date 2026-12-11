@@ -7,6 +7,20 @@ categories: Crônica
 
 ## Assortment 10.Dez26
 
+### Zork
+
+Es ist gar nicht so leicht an gute Transkripte von Textadventures ranzukommen. [Hier für Zork](https://ia600904.us.archive.org/15/items/zork1-appleii-tas-20260821/100%25-80-brief.transcript.txt).
+
+Dieses Transkript ist ein Tool Assisted Speedrun (TAS). [Zarf](https://blog.zarfhome.com/2026/12/zork-speedrun) erklärt was das ist. Kurz: Zork muss auf altem Apple2 gespielt werden, der Emulator kann zurückspulen weil der über Fennel das auf Lua läuft gesteuert wird wodurch die richtige Eingabe der Kommando-Buchstaben bestimmt werden kann weil diese den Zufallsgenerator bestimmen der ja im Speicher überwacht wird ... Es ist schon fast eine Häme wo die Leute ihr Hirnschmalz reinstecken.
+
+Jedenfalls hab ich den bisher kürzestmöglichen Text von Zork als Lesevergnügen. Auf das kommts an.
+
+Weil ich schon dabei bin und weil Zork wie 90% Schokolade etwas trocken ist, viel Spass beim Lesen von Planetfall: Another routine day of drudgery aboard the Stellar Patrol Ship Feinstein. This morning's assignment for a certain lowly Ensign Seventh Class: scrubbing the filthy metal deck ... [download text](https://intfiction.org/uploads/short-url/3O4DrSYtJrhc2QPXqEUVX9tclPz.txt)
+
+Das Meisterwerk ist [Trinity](https://intfiction.org/t/lets-play-trinity-by-brian-moriarty/65799)
+
+### EMK
+
 Die Europäische Menschenrechtskonvention hat Verfassungsrang.
 
 Artikel 3 – Verbot der Folter: "Niemand darf der Folter oder unmenschlicher oder erniedrigender Strafe oder Behandlung unterworfen werden."
@@ -279,6 +293,8 @@ Sobald es um nichtverbale Erkenntnis geht, es also etwa über das Innere der Nat
 Von den wissenschaftlich gewonnenen Wahrheiten kann ich nur wollen, dass sie von jedem vertreten werden.
 
 Es ist der freie Wille der sich einem Protokoll unterwirft.
+
+Wissenschaft will wissen wie Gott denkt, Induktion will nicht wissen wo das CO2 von meiner Gastherme hingeht (was ich nicht weiss, macht mich nicht heiss).
 
 Die Induktion ist der Ausdruck einer Menge von Fakten, die Wissenschaft ist die Erklärung dieser Fakten. Ich kann nur wollen dass Induktion von niemandem verleugnet und Wissenschaft von jedem vertreten wird.
 
