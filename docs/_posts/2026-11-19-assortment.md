@@ -7,9 +7,15 @@ categories: Crônica
 
 ## Assortment 12.Dez26
 
+### Scott McCloud's erster Band [Understanding Comics](https://www.thalia.at/shop/home/artikeldetails/A1001464475)
+
+soll wohl ziemlich gut sein. Diese Info ist ein Abfall der ganzen KI Diskussionen, ich kann weiter nix darüber sagen dass die Folgebände eher abfallen.
+
+Das Point and Click [Peridium](https://powerhoof.itch.io/peridium) muss ich mal anschaun, es kommt nach John Carpenter's "The Thing".
+
 ### Helitorus
 
-Ein Blick auf den Screenshot des Helitorus zeigt eine [sich um den Torus windende Helix](https://github.com/b12n-oss/lisp-games/tree/main/helitorus#ports).
+Ein Blick auf den Screenshot des Helitorus zeigt eine [sich um den Torus windende Helix](https://b12n-oss.github.io/lisp-games/guide/helitorus.html).
 
 Das Beispiel läuft bisher auf den vier Dialekten Clojure/JVM (das Original), Clojure/Native (vormals jank), jolt und babashka mit einer jeweils  charakteristischen Performance.
 
@@ -19,7 +25,7 @@ Das wirklich coole ist, dass der Chemaclass jetzt auch einen Beitrag für PHP ge
 
 Der Name "Clojure" ist geschützt und so ist es eine Art Segnung dass jank sich jetzt Clojure/Native nennen darf.
 
-Der Dialekt laufend auf PHP heisst Phel. Ich hab am 29. Oktober im  Slack-Channel argumentiert:
+Der Dialekt laufend auf PHP heisst Phel. Ich hab am 29. Oktober im  entsprechenden Slack-Channel argumentiert:
 
 > Phel joining lisp-games would be an awesome message, I think. Such a contribution would serve the whole Clojure community but especially so the status of Phel within the PHP community ... to "close the gap between today's PHP and the outdated perception"
 
@@ -46,6 +52,12 @@ Festgeschriebene tabuisiert ist das Wort und der Begriff. Der Logos "AI". Nicht 
 
 Das heisst, kein Mitglied darf bei einem anderen Poster direkt nachfragen ob im Projekt das Mittel namens KI verwendet worden ist. Jeder muss annehmen dass jedes vorgestellte Verfahren "predominently" KI frei ist.
 
+Das Tabu ist festgeschrieben, kann aber hi und da am speziellen Ort diskutiert werden.
+
+>  ask the question in [the channel called] "Site Feedback" at an appropriate time. We don’t want a policy that forbids people from discussing the policy.
+
+Man geht generell davon aus dass User die länger dabei sind ("Trust Level") Wohlverhalten zeigen werden.
+
 > We will rely on the existing forum Trust Level restrictions to filter out the slop
 
 Das heisst, übermässige Verwendung von KI-Technik darf nur von den Forumsadministratoren geahndet werden. Das heisst KI-Slop verstecken wird leicht gemacht, denn die Moderatoren sind nur Ehrenamtlich. Das ist bewusst so um Hexenjagden zu vermeiden.
@@ -53,9 +65,11 @@ Das heisst, übermässige Verwendung von KI-Technik darf nur von den Forumsadmin
 > What needs to be made by a human to qualify as “human-made”? Text? Graphics? Code? Translation? Does using grammar checkers or text-to-speech disqualify a project from being human-made?  
 > We explicitly refuse to define this. Use your own discretion.
 
-Es ist wie im Büro "always business casual": Wenn du dich vorm Spiegel fragst ob das Outfit noch durchgeht, dann geht's nicht durch.
+Es ist wie im Büro "always business casual": Wenn du dich vorm Spiegel fragst ob das Outfit noch durchgeht, dann geht's nicht durch. Im echten Zweifel über den Zweifel kann man nachfragen.
 
-> In particular, if you see something you suspect is not human-made, don’t call them out on it. Just flag it for moderator attention. 
+> In particular, if you see something you suspect is not human-made, don’t call them out on it. Just flag it for moderator attention.
+
+Es gibt also 
 
 #### Edgecase: Longstanding IF Tools
 
@@ -71,8 +85,19 @@ Im Allgemeinen gilt, dass gute Spiele schwieriger zu machen sind als neue Tools 
 
 Für mich heisst das (deswegen oder trotzdem) umso mehr, dass ich für meine Blöcke ein interaktives Buch schreiben muss das  besser ist als die Texte vom Sussman. Keine Kleinigkeit. Ich hab also schon mal, weil ich ja darf und kann, ein Announcement gemacht im [IntFiction-Forum für mein altes Spielchen aus 2022](https://intfiction.org/t/gamification-of-math-using-a-graphical-parser-interface/83383). Hab schon vier Herzerln!
 
-## Assortment 10.Dez26
+#### The "Compassion" argument
 
+Es gibt den Rat eines Users, man solle Mitgefühl haben, die Antwort ist: Mitgefühl ist zu ermüdend auf die Dauer.
+
+> Thinking compassionately, what they [AI-slop programmers ] “need” is a place to share what they have worked on, so they get feedback on it and experience the dopamine glow of other people interacting with something they made.
+
+Antwort:
+
+> The problem is that we’ve already tried that. There was a period of time where [new] people regularly entered AI games into competitions, and [experienced veteran] people tried to engage with them fairly. Yes, the general consensus was that they sucked, but [veteran] reviewers gave genuine constructive criticism rather than just dismissing them out of hand. The end result is that the feedback did nothing, and [veteran] players got fatigued and demoralized to the point that they started calling for AI to be banned.
+
+In meinen eigenen Worten: ab einem gewissen Zeitpunkt muss die "Tastende Deduktion" fallen und als Ersatz der "Induktive Schluss" zur Anwendung kommen.
+
+## Assortment 10.Dez26
 
 ### Zork
 
