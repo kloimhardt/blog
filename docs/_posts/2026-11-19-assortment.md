@@ -5,11 +5,35 @@ date:   2026-11-19 06:00:00 +0100
 categories: Crônica
 ---
 
+## Assortment 12.Dez26
+
+### Helitorus
+
+Ein Blick auf den Screenshot des Helitorus zeigt eine [sich um den Torus windende Helix](https://github.com/b12n-oss/lisp-games/tree/main/helitorus#ports).
+
+Das Beispiel läuft bisher auf den vier Dialekten Clojure/JVM (das Original), Clojure/Native (vormals jank), jolt und babashka mit einer jeweils  charakteristischen Performance.
+
+Wie unten bei den "Lisp Games" angedacht, hab ich jetzt den Bun Beitrag gemacht: [Helitorus for Squint on Bun](https://github.com/b12n-oss/lisp-games/pull/1)
+
+Das wirklich coole ist, dass der Chemaclass jetzt auch einen Beitrag für PHP gemacht hat: [Helitorus for Phel on PHP](https://github.com/b12n-oss/lisp-games/pull/2)
+
+Der Name "Clojure" ist geschützt und so ist es eine Art Segnung dass jank sich jetzt Clojure/Native nennen darf.
+
+Der Dialekt laufend auf PHP heisst Phel. Ich hab am 29. Oktober im  Slack-Channel argumentiert:
+
+> Phel joining lisp-games would be an awesome message, I think. Such a contribution would serve the whole Clojure community but especially so the status of Phel within the PHP community ... to "close the gap between today's PHP and the outdated perception"
+
+Es gab einen guten Monat keine Reaktion bis jetzt wo ich meinen eigenen Bun Beitrag gemacht habe, die Phel Leute haben das wohl irgendwie mitgekriegt (oder es gibt keinen Zusammenhang und ihr zeitgleicher Beitrag ist Zufall -- nah).
+
+Ich bin gespannt auf die offiziellen Zahlen. Soweit ich sehe ist Bun am Schnellsten von allen. PHP ist laut Chemaclass gleichauf mit dem Original.
+
+In Europa läuft viel auf PHP, eine Runtime die sich von einem ziemlichen Hotchpotch zu einer guten Maschine entwickelt hat. Clojure, verwendet als [PHP Ambassador](https://thephp.foundation/blog/2026/08/13/php-ambassadors-six-weeks-in/), hilft "to close the gap", wie es im PHP Strategiedokument heisst.
+
 ## Assortment 11.Dez26
 
 ### IF Forum
 
-Im Forum werden neue Spiele und Entwicklertools vorgestellt und diskutiert. Heute gab's einen Knaller:
+Im Forum werden neue Spiele und Entwicklertools vorgestellt und diskutiert. Heute gab's einen Knaller, wir haben jetzt ein veritables Tabu im Stamm:
 
 > In the public sections of the intfiction.org forum, these three things are now off-topic and banned (not even to be discussed in the off-topic category):  
 > 1. Projects that are not predominantly a work of human creativity  
@@ -18,11 +42,13 @@ Im Forum werden neue Spiele und Entwicklertools vorgestellt und diskutiert. Heut
 
 > posts “here’s my new AI project”, it will be deleted. If they post a project without disclosing AI usage, we will assume they’re following the rules by default.
 
-Das heisst, kein Mitglied darf bei einem Poster direkt nachfragen ob das Projekt KI verwendet hat. Jeder muss annehmen dass jedes vorgestellte Projekt KI frei ist.
+Festgeschriebene tabuisiert ist das Wort und der Begriff. Der Logos "AI". Nicht generell verboten ist hingegen das Mittel und das Verfahren. Die Technê namens "AI".
+
+Das heisst, kein Mitglied darf bei einem anderen Poster direkt nachfragen ob im Projekt das Mittel namens KI verwendet worden ist. Jeder muss annehmen dass jedes vorgestellte Verfahren "predominently" KI frei ist.
 
 > We will rely on the existing forum Trust Level restrictions to filter out the slop
 
-Das heisst, KI darf nur von den Forumsadministratoren geahndet werden. Das heisst KI-Slop verstecken wird leicht gemacht, denn die Moderatoren sind nur Ehrenamtlich. Das ist bewusst so um Hexenjagden zu vermeiden.
+Das heisst, übermässige Verwendung von KI-Technik darf nur von den Forumsadministratoren geahndet werden. Das heisst KI-Slop verstecken wird leicht gemacht, denn die Moderatoren sind nur Ehrenamtlich. Das ist bewusst so um Hexenjagden zu vermeiden.
 
 > What needs to be made by a human to qualify as “human-made”? Text? Graphics? Code? Translation? Does using grammar checkers or text-to-speech disqualify a project from being human-made?  
 > We explicitly refuse to define this. Use your own discretion.
@@ -37,7 +63,9 @@ Es gibt eine Whitelist. [meine Ergänzungen in eckigen Klammern]
 
 > There are some tools whose maintainers now describe Claude as the real maintainer, meaning that strictly speaking those should not be allowed [to be mentioned in forum posts, Anm.]. But because of their long history in the community, and the fact that people are actively using them to create their own human-authored work, we’re going to make a special exception for them. [Announcements of] New releases of existing widely-used tools are allowed, even if they’re primarily AI-maintained, but the threads will be locked after posting.
 
-Das heisst: während vorgestellte Spiele mit jedem beliebigen Tool gemacht worden sein können, gibt's Werbung im Forum nur für ausschliesslich eine Handvoll Tools. Jemand der eine neues Tool bewerben will, muss also zuerst ein Spiel machen.
+Das heisst: während vorgestellte Spiele in jedem beliebigen Tool (aber selbst) getippt und geklickt worden sein können, gibt's Werbung im Forum nur für ausschliesslich eine handvoll Tools. Jemand der eine neues Tool bewerben will, muss also zuerst ein Spiel machen.
+
+Am Anfang kann nicht der Logos einer KI-Technê stehen. Das Fleisch muss koscher sein. Oder das Essen vegan.
 
 Im Allgemeinen gilt, dass gute Spiele schwieriger zu machen sind als neue Tools welche aber bis jetzt schon nur dann eine Chance hatten, wenn ein wirklich gutes Spiel vorgestellt wurde. Es gab aber z.B. beim Quest-Tool den Fall, dass der Autor selbst nie ein Spiel gemacht sondern nur das Tool beworben hat. Dieser Weg ist ab heute passee, was zu verkraften ist, weil es gibt ja auch noch Reddit.
 
