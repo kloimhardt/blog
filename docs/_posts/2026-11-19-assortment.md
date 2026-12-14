@@ -13,15 +13,19 @@ Ein kleines Textadventure+Graphik nach meinem Geschmack. Die statischen Graphike
 
 Eigentlich sollt ich nicht sharen, es gibt die [Offizielle Seite von Stefan Vogt](https://8bitgames.itch.io/rabenstein) aber die ist unbequem.
 
-Der Textparser versteht nur zwei Worte, also EXAMINE (kurz X), SEARCH und USE alle Objekte in der "You notice" Zeile und den Hinweisen im Text folgen. Kein sterben oder ungewinnbarer Zustand.
+Der Textparser versteht nur zwei Worte, also EXAMINE (kurz X), SEARCH und USE alle Objekte in der "You notice" Zeile und den Hinweisen im Text folgen. Kein sterben oder ungewinnbarer Zustand. Es gibt auch [InvisiClue Hints](https://intfiction.org/t/the-curse-of-rabenstein-invisiclues-hints/45136)
 
-Beim Parserinterface spielen sich die Möglichkeiten im Kopf ab. "kill vampire", "burn carriage" kennt das Spiel nicht, aber es fällt einem ein. Ein Kunstwerk regt die Phantasie an. Auch mal Xen was nicht in "You notice" steht.
+Die Implementierung ist in einem alten spanischen System namens DAAD aus den 80ern, darum nur Zweiwortparser. Auch sind die Texte selber kürzer, nehm an wegen Speicherlimit. Für mich der Sweetspot.
+
+Beim Parserinterface spielen sich die Möglichkeiten im Kopf ab. "kill vampire", "burn carriage" kennt das Spiel nicht, aber es fällt einem ein. Ein Kunstwerk regt die Phantasie an. Auch mal eXamin-en was nicht in "You notice" steht.
 
 Für den C64 gibts auch (auf Deutsch) die Point+Click Version, könnt man mit Emulator. Aber was ich auf [youtube sehe](https://www.youtube.com/watch?v=ZmFerhFITSM) bringt's das nicht. So ein P&C interface muss wie Eric the Unready ausschauen. Zudi's Scarlett Interface würd sich speziell eigenen hier.
 
 Überhaupt soll die Parserversion neben dem C64 auch auf Atari ST, Amiga, Plus/4, CPC, ZX Spectrum (+3, ESXDOS, Next) und DOS laufen.
 
 Vorher hab ich implizit eine C64er Pont&Click-Engine namens D42 runtergemacht mit der auch eine (dann gar nicht mehr passende) statische Monkey Island Version gemacht wurde. Damit sind sicher nicht die tollen C64 Graphiken gemeint. Im Gegenteil sollte es nur 160x200 C64 Graphiken geben, so wie auch bei der vollen [Monkey Island ScummVM C64 Version](https://pixeldust.se/#projekt/vmwacprwyljr).
+
+Und dann hab ich noch [The Dark Dagger](https://ejvg.itch.io/the-dark-dagger) gefunden. Das hat ein Spanier mit dem genannten spanischen 80er DAAD System im Jahr 2024 exklusiv für den Sinclair ZX hergestellt. Da gibt's noch und wieder Hardware von, ist ja der Z80 Chip vom Faggin. Ich hab mir natürlich nicht die Kassetten-Daten in den ZX Spectrum Emulator geladen, das wär ja viiieeel zu nerdig (ähm).
 
 ## Assortment 12.Dez26
 
