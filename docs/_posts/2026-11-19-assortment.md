@@ -5,7 +5,37 @@ date:   2026-11-19 06:00:00 +0100
 categories: Crônica
 ---
 
+## Assortment 14.Dez26
+
+### Curse of Rabenstein
+
+Ein kleines Textadventure+Graphik nach meinem Geschmack. Die statischen Graphiken sind wunderschön. Ich share hier [meinen google drive link zum gleich spielen](https://drive.google.com/file/d/1roSlXJEUlOfmM6sjAr4uPyY1aVYPb2fs/view)
+
+Eigentlich sollt ich nicht sharen, es gibt die [Offizielle Seite von Stefan Vogt](https://8bitgames.itch.io/rabenstein) aber die ist unbequem.
+
+Der Textparser versteht nur zwei Worte, also EXAMINE (kurz X), SEARCH und USE alle Objekte in der "You notice" Zeile und den Hinweisen im Text folgen. Kein sterben oder ungewinnbarer Zustand.
+
+Beim Parserinterface spielen sich die Möglichkeiten im Kopf ab. "kill vampire", "burn carriage" kennt das Spiel nicht, aber es fällt einem ein. Ein Kunstwerk regt die Phantasie an. Auch mal Xen was nicht in "You notice" steht.
+
+Für den C64 gibts auch (auf Deutsch) die Point+Click Version, könnt man mit Emulator. Aber was ich auf [youtube sehe](https://www.youtube.com/watch?v=ZmFerhFITSM) bringt's das nicht. So ein P&C interface muss wie Eric the Unready ausschauen. Zudi's Scarlett Interface würd sich speziell eigenen hier.
+
+Überhaupt soll die Parserversion neben dem C64 auch auf Atari ST, Amiga, Plus/4, CPC, ZX Spectrum (+3, ESXDOS, Next) und DOS laufen.
+
+Vorher hab ich implizit eine C64er Pont&Click-Engine namens D42 runtergemacht mit der auch eine (dann gar nicht mehr passende) statische Monkey Island Version gemacht wurde. Damit sind sicher nicht die tollen C64 Graphiken gemeint. Im Gegenteil sollte es nur 160x200 C64 Graphiken geben, so wie auch bei der vollen [Monkey Island ScummVM C64 Version](https://pixeldust.se/#projekt/vmwacprwyljr).
+
 ## Assortment 12.Dez26
+
+### Immer
+
+wenn einer "frankly and openly" die Wahrheit sagt und ständig wiederholt, dann gibt er tatsächlich die Wahrheit zu. Das nennt sich "hide in plain sight". Oder Schamlos.
+
+Die Idee dahinter ist von einer wichtigeren Wahrheit abzulenken. Dem Elefant im Raum.
+
+Ich will damit nicht sagen dass Bill Gates was Schlechtes tut mit seinem KI Doom. Das Interessante ist dass er selber seinen Bunker auf Neuseeland hat mit Privatarmee welche explosive Halskrausen trägt wo er den Drücker in der Hand hält. Ich denk mir eine Epstein Co+KG wird's auch geben.
+
+Mann, warum bin ich da nicht dabei auf Neuseeland? Die Antwort auf 80% der Fragen ist Geld.
+
+Na gut, ich weiss ja nichtmal ob Bill auch wirklich dabei ist.
 
 ### Scott McCloud's erster Band [Understanding Comics](https://www.thalia.at/shop/home/artikeldetails/A1001464475)
 
@@ -33,7 +63,9 @@ Es gab einen guten Monat keine Reaktion bis jetzt wo ich meinen eigenen Bun Beit
 
 Ich bin gespannt auf die offiziellen Zahlen. Soweit ich sehe ist Bun am Schnellsten von allen. PHP ist laut Chemaclass gleichauf mit dem Original.
 
-In Europa läuft viel auf PHP, eine Runtime die sich von einem ziemlichen Hotchpotch zu einer guten Maschine entwickelt hat. Clojure, verwendet als [PHP Ambassador](https://thephp.foundation/blog/2026/08/13/php-ambassadors-six-weeks-in/), hilft "to close the gap", wie es im PHP Strategiedokument heisst.
+In Europa läuft viel auf PHP, eine Runtime die sich von einem ziemlichen Hotchpotch zu einer guten Maschine entwickelt hat. Seit 2023 hat's Lamdas, jetzt grad bekam's [partial application](https://thephp.foundation/blog/2025/12/08/partial-application/) und in Zukunft wird's function composition geben, PHP ist also eine richtige Sprache geworden. Richtig heisst modern heisst Lambda-calculus heisst endlich altbacken mit dem ältesten Konzept von der Welt.
+
+Clojure, wenn es als [PHP Ambassador](https://thephp.foundation/blog/2026/08/13/php-ambassadors-six-weeks-in/) verwendet wird, hilft "to close the gap", wie es im PHP Strategiedokument heisst.
 
 ## Assortment 11.Dez26
 
@@ -50,26 +82,26 @@ Im Forum werden neue Spiele und Entwicklertools vorgestellt und diskutiert. Heut
 
 Festgeschriebene tabuisiert ist das Wort und der Begriff. Der Logos "AI". Nicht generell verboten ist hingegen das Mittel und das Verfahren. Die Technê namens "AI".
 
-Das heisst, kein Mitglied darf bei einem anderen Poster direkt nachfragen ob im Projekt das Mittel namens KI verwendet worden ist. Jeder muss annehmen dass jedes vorgestellte Verfahren "predominently" KI frei ist.
-
 Das Tabu ist festgeschrieben, kann aber hi und da am speziellen Ort diskutiert werden.
 
 >  ask the question in [the channel called] "Site Feedback" at an appropriate time. We don’t want a policy that forbids people from discussing the policy.
+
+Eine Grenze für 1) ist nicht klar gezogen, es gibt keinen Limes. Granza ist ja auch slawisch und bedeutet Grenzbereich.
+
+> What needs to be made by a human to qualify as “human-made”? Text? Graphics? Code? Translation? Does using grammar checkers or text-to-speech disqualify a project from being human-made?  
+> We explicitly refuse to define this. Use your own discretion.
+
+Es ist wie im Büro "always business casual": Wenn du dich vorm Spiegel fragst ob das Outfit noch durchgeht, dann geht's nicht durch. Die Idee ist dass man bei zu viel KI sowieso geflagged wird und dann die Administratoren entscheiden.
 
 Man geht generell davon aus dass User die länger dabei sind ("Trust Level") Wohlverhalten zeigen werden.
 
 > We will rely on the existing forum Trust Level restrictions to filter out the slop
 
+Das heisst, kein Mitglied darf bei einem anderen Poster direkt nachfragen ob im Projekt das Mittel namens KI verwendet worden ist. Jeder muss annehmen dass jedes vorgestellte Verfahren "predominantly" KI frei ist.
+
 Das heisst, übermässige Verwendung von KI-Technik darf nur von den Forumsadministratoren geahndet werden. Das heisst KI-Slop verstecken wird leicht gemacht, denn die Moderatoren sind nur Ehrenamtlich. Das ist bewusst so um Hexenjagden zu vermeiden.
 
-> What needs to be made by a human to qualify as “human-made”? Text? Graphics? Code? Translation? Does using grammar checkers or text-to-speech disqualify a project from being human-made?  
-> We explicitly refuse to define this. Use your own discretion.
-
-Es ist wie im Büro "always business casual": Wenn du dich vorm Spiegel fragst ob das Outfit noch durchgeht, dann geht's nicht durch. Im echten Zweifel über den Zweifel kann man nachfragen.
-
 > In particular, if you see something you suspect is not human-made, don’t call them out on it. Just flag it for moderator attention.
-
-Es gibt also 
 
 #### Edgecase: Longstanding IF Tools
 
@@ -279,9 +311,9 @@ Danke an Fabrice Bellard für beides: TCC + QuickJS.
 
 ist manifestes objektives Wissen. Nur ein gelernter Österreicher ist ein echter Österreicher. Und niemand Einzelner allein weiss warum dieses Land funktioniert, nur in Summe weiss hi und da einer was.
 
-Keiner kann entscheiden Österreicher zu sein, Österreicher lernt man, das ist Fakt. Jeder Mensch kann das, mancher mit Talent wird sich leichter tun, wie's halt so ist, beim objektiven Wissen.
+Keiner kann entscheiden Österreicher zu sein, Österreicher lernt man, das ist Fakt. You do not learn it, you are being learnt. Es ist wie Hypnose, die geht auch nur bei denen die sich nicht wehren. Es ist bei weitem nicht nur eine schöne Erfahrung. By a wide margin, that is.
 
-You do not learn it, you are being learnt. Es ist wie Hypnose, die geht auch nur bei denen die sich nicht wehren. Es ist bei weitem nicht nur eine schöne Erfahrung. By a wide margin, that is.
+Jeder Mensch kann das, mancher [mit Talent wird sich leichter tun](https://www.apa.org/pubs/highlights/spotlight/issue-192). Wie's halt so ist, beim objektiven Wissen.
 
 Kann die KI jemals erfassen wie man ein echter Österreicher ist? Das Lachen der klingenden Bierkrüge ist die Antwort.
 
@@ -587,6 +619,8 @@ So Korrupt ist selbst die Finanzwelt nicht dass sie sowas auf Dauer zulässt.
 "Empörung ist noch keine Rechtsmeinung". So der Titel des Standard Artikels, ein Kommentar vom Berliner Juristen Knoll-Tudor zur Warnung der 35 Soros-CEU-Lehrenden. "Das Völkerrecht kennt nämlich keine Rechtswidrigkeit kraft moralischer Missbilligung".
 
 Die Diskussion zu Ruanda nimmt Fahrt auf und sie ist ziemlich sachlich. Ein Fortschritt unserer europäischen Demokratie: die Humanities departments werden von den Legal departments herausgefordert.
+
+Die grösste Ursache für die Probleme Europas ist der russische Angriffskrieg gegen die Ukraine und der russische Schattenkrieg gegen den Rest Europas. Wir können die kleinen und teilweisen  Lösungsversuche der Auswirkungen gerade deswegen nicht vernachlässigen.
 
 ## Assortment 21.Nov26
 
