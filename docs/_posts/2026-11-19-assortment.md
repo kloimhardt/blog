@@ -5,13 +5,25 @@ date:   2026-11-19 06:00:00 +0100
 categories: Crônica
 ---
 
+## Assortment 16.Dez26
+
+### [CERN-OHL-S-2.0](https://en.wikipedia.org/wiki/CERN_Open_Hardware_Licence)
+
+Der neue [Taschenrechner p'lisp](https://playplisp.com/workbench) soll 50 Euro kosten und ist OHL.
+
+So ein kleines Hardware Startup ist bei den Amis der Bay Area überhaupt kein Problem mehr, [Nicholas van de Walle sitzt in Oakland](https://pixelicious.com/)
+
+Kleine Hardware ist gut. Wer braucht einen SUV wenns ein Radl auch tut? Seit Sommer läuft [HamsterOS](https://meanhamster.com/products/hamsteros) auf kleinen, alten Systeme wie dem C64. Die KI schreibt auf grossen Rechnern Software für kleine Rechner.
+
 ## Assortment 14.Dez26
 
 ### Curse of Rabenstein
 
-Ein kleines Textadventure+Graphik nach meinem Geschmack. Die statischen Graphiken sind wunderschön. Ich share hier [meinen google drive link zum gleich spielen](https://drive.google.com/file/d/1roSlXJEUlOfmM6sjAr4uPyY1aVYPb2fs/view)
+Ein kleines illustriertes Textadventure nach meinem Geschmack. Die statischen Graphiken sind wunderschön. Ich share hier [meinen google drive link zum gleich spielen](https://drive.google.com/file/d/1roSlXJEUlOfmM6sjAr4uPyY1aVYPb2fs/view)
 
 Eigentlich sollt ich nicht sharen, es gibt die [Offizielle Seite von Stefan Vogt](https://8bitgames.itch.io/rabenstein) aber die ist unbequem.
+
+Die Handlung ist im Schwarzwald (hatte ich [Pentiment](https://pentiment.obsidian.net/) mal erwähnt ? Irgendwann muss ich mal "Curse of Castle Werfen" oder "Sounds of Saalsberg" machen.)
 
 Der Textparser versteht nur zwei Worte, also EXAMINE (kurz X), SEARCH und USE alle Objekte in der "You notice" Zeile und den Hinweisen im Text folgen. Kein sterben oder ungewinnbarer Zustand. Es gibt auch [InvisiClue Hints](https://intfiction.org/t/the-curse-of-rabenstein-invisiclues-hints/45136)
 
@@ -26,6 +38,8 @@ Für den C64 gibts auch (auf Deutsch) die Point+Click Version, könnt man mit Em
 Vorher hab ich implizit eine C64er Pont&Click-Engine namens D42 runtergemacht mit der auch eine (dann gar nicht mehr passende) statische Monkey Island Version gemacht wurde. Damit sind sicher nicht die tollen C64 Graphiken gemeint. Im Gegenteil sollte es nur 160x200 C64 Graphiken geben, so wie auch bei der vollen [Monkey Island ScummVM C64 Version](https://pixeldust.se/#projekt/vmwacprwyljr).
 
 Und dann hab ich noch [The Dark Dagger](https://ejvg.itch.io/the-dark-dagger) gefunden. Das hat ein Spanier mit dem genannten spanischen 80er DAAD System im Jahr 2024 exklusiv für den Sinclair ZX hergestellt. Da gibt's noch und wieder Hardware von, ist ja der Z80 Chip vom Faggin. Ich hab mir natürlich nicht die Kassetten-Daten in den ZX Spectrum Emulator geladen, das wär ja viiieeel zu nerdig (ähm).
+
+Die Spiele werden auf starker moderner Hardware gemacht, laufen aber auf der schwachen. Ich denke das ist der Weg in die Zukunft für jede Software, die wenigsten brauchen so unglaubliche Hardware. Auch starke KI Modelle die für schwache vortrainieren, dasselbe.
 
 ## Assortment 12.Dez26
 
