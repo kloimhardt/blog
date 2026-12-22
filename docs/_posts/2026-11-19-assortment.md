@@ -7,6 +7,20 @@ categories: Crônica
 
 ## Assortment 22.Dez26
 
+### Gottesbeweis
+
+Der Atheist wird immer gefragt welche Tatsachen ihn denn von Gott überzeugen könnten. Das ist einfach.
+
+Wenn keinen mehr die Gier plagt, wenn keiner mehr zur Lüge gezwungen ist, wenn man sein Zeug rumliegen lassen kann und trotzdem nichts wegkommt, keiner mehr notgeil und -ständig ist, keiner mehr abgemurkst wird, wenn jeder akzeptiert wird wie er grad ist, wenn jeder es auch mal schafft gar nix zu tun, keiner mehr zwanghaft seinen Gott nennen muss, niemand mehr fürchtet die Idealfigur zu verlieren also jeder allein auf sein Inneres hören kann.
+
+Nur für den Fall dass jemand mal fragen sollte.
+
+### Der Sinn des Lebens
+
+ist einfach das Sinnlose wegzulassen und den Unsinn zu vermeiden.
+
+Nur für den Fall dass jemand mal fragen wollte.
+
 ### Philanthropie
 
 Caritas. Die Menschen-Freundschaft. Diese Menschen-F unterscheidet sich zwischen Nächsten-F und Fernsten-F.
