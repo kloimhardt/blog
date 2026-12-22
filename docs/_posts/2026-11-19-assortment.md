@@ -5,6 +5,28 @@ date:   2026-11-19 06:00:00 +0100
 categories: Crônica
 ---
 
+## Assortment 22.Dez26
+
+### Philanthropie
+
+Caritas. Die Menschen-Freundschaft. Diese Menschen-F unterscheidet sich zwischen Nächsten-F und Fernsten-F.
+
+Alice Schwarzer sagt im Cicero Podcast:
+
+> Die Frauenbewegung ist entstanden in der westlichen Welt als Reaktion auf die Linke. Weil die Genossinnen gesagt haben: Moment mal, der will noch den letzten Bauern in Bolivien retten aber ich soll weiter Flugblätter tippen und Kaffe kochen ... Von daher waren die Linken immer die grössten Feinde von unabhängigen [auch: autonomen Anm.] Feministinnen.
+
+Safranski sagt im Sternstunden Podcast auf den Hinweis dass unsere Mitmenschlichkeit wegen der weltweit vielen weit und ärmeren Menschen herausgefordert wäre:
+
+> [Unsere Mitmenschlichkeit] ist aber auch zum Teil überfordert... Es gibt so etwas wie eine Hysterie der Kommunikation mit Fernen zu kommunizieren und der Nahbereich verkümmert.
+
+Weiland Kirchschläger meinte, er habe sich immer um ein gutes Verhältnis mit den Nachbarn bemüht, denn es wäre ja leicht gut mit den Fernen auszukommen.
+
+Im Schlusskapitel von "Leadership" schreibt Kissinger: „The West’s secondary schools and universities remain very good at educating activists and technicians“. Das führe zu einer falsch verstandenen Art von Meritokratie von „excellent test scores and sterling résumés“, junge Akademiker sähen sich lieber als „globe-trotting“ und sprächen von „self expression“. Wirkliche Meritokratie bestünde jedoch in „deep literacy“, junge Menschen sollten versuchen „regional-level leaders in civil service“ zu werden und von „obligation“ sprechen.
+
+Alle plädieren also für die Nächsten-Freundschaft. Ich schliesse mich all diesen an.
+
+Jetzt Schiller "Es kann der Frömmste nicht in Frieden leben, wenns dem Nachbarn nicht gefällt." Weiter weiss ich nicht.
+
 ## Assortment 16.Dez26
 
 ### [CERN-OHL-S-2.0](https://en.wikipedia.org/wiki/CERN_Open_Hardware_Licence)
@@ -13,7 +35,7 @@ Der neue [Taschenrechner p'lisp](https://playplisp.com/workbench) soll 50 Euro k
 
 So ein kleines Hardware Startup ist bei den Amis der Bay Area überhaupt kein Problem mehr, [Nicholas van de Walle sitzt in Oakland](https://pixelicious.com/)
 
-Kleine Hardware ist gut. Wer braucht einen SUV wenns ein Radl auch tut? Seit Sommer läuft [HamsterOS](https://meanhamster.com/products/hamsteros) auf kleinen, alten Systeme wie dem C64. Die KI schreibt auf grossen Rechnern Software für kleine Rechner.
+Kleine Hardware ist gut. Wer braucht einen SUV wenns ein Radl auch tut? Seit Sommer gibt's z.B. [HamsterOS](https://meanhamster.com/products/hamsteros), das auf kleinen, alten Systemen wie dem C64 läuft. Die KI schreibt auf grossen Rechnern Software für kleine Rechner.
 
 ## Assortment 14.Dez26
 
