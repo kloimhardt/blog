@@ -11,13 +11,13 @@ categories: Crônica
 
 Der Atheist wird immer gefragt welche Tatsachen ihn denn von Gott überzeugen könnten. Das ist einfach.
 
-Wenn niemand von Neid und Geilheit geplagt wird, wenn keiner mehr lügen muss, wenn rumliegendes Zeug trotzdem nicht wegkommt, wenn jeweils beide den Verkehr angenehm finden und niemand abgemurkst wird, wenn jeder geduldig sich akzeptieren lässt und es manchmal auch schafft gar nix zu tun, wenn keiner mehr zwanghaft seinen Gott nennen muss, wenn niemand sich fürchtet die Idealfiguren zu verlieren also jeder allein auf sein Inneres hören kann.
+Wenn niemand von Neid und Geilheit geplagt wird, wenn keiner mehr lügen muss, wenn rumliegendes Zeug trotzdem nicht wegkommt, wenn jeweils immer beide den Verkehr angenehm finden und niemand abgemurkst wird, wenn jeder geduldig sich akzeptieren lässt und es manchmal auch schafft gar nix zu tun, wenn keiner mehr zwanghaft seinen Gott nennen muss, wenn niemand sich fürchtet die Idealfiguren zu verlieren also jeder allein auf sein Inneres hören kann.
 
 Nur für den Fall dass jemand mal fragen sollte.
 
 ### Der Sinn des Lebens
 
-ist einfach das Sinnlose wegzulassen und den Unsinn zu vermeiden.
+ist einfach das Sinnlose wegzulassen und den Unsinn einzuhegen.
 
 Nur für den Fall dass jemand mal fragen wollte.
 
