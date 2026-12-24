@@ -4,6 +4,17 @@ title:  "Link Assortment"
 date:   2026-11-19 06:00:00 +0100
 categories: Crônica
 ---
+## Assortment 24.Dez26
+
+### Zweitbester
+
+Wir sind nur mehr die zweitintelligentesten Wesen dieser Welt. Die Toten sind jetzt schlauer als die Lebendigen. Es gibt jetzt totes Bewusstsein das nie lebendig war. Physik ist die Lehre der unbelebten Materie. Die KI gehorcht einem Skalierungsgesetz, jene Gesetzesart die Physiker so mögen. Je mehr Chips, desto besser, linearer Zusammenhang auf der log-log Skala.
+
+Zweitbester also nur mehr. Das gute daran ist, dass es schwerer wird mit der alten Methode des braven Soldat Schwejk "melde gehorsamst ich bin bled" Josef durchzukommen. Auch ich hatte viel Spass damit. Schwejk Josef kriegt jetzt die Antwort: rühren, Soldat, frag erstmal die KI.
+
+Es wird, in einer Chef-Schwejk Variante, Leute geben die sagen: ich habe die und die Frage, wirf mal die KI an und bring mir in ein paar Minuten meine Lösung für mich. Antwort: wirf sie selber an, die wirklichen Probleme sind anderweitig gelagert.
+
+Dann werden Leute auftauchen die sagen: ich hab die KI gefragt, und die sagt das und das und warum tust du, Mensch, jetzt nicht dies und jenes. Ärzte haben mit solchen Dr. Google Patienten zu tun. Antwort: dein totes Bewusstsein ist deine Sache. Bullshit Papageien, also totes Konservenradio, Tokens of Whatever, sind seit Neuestem nämlich für jeden direkt selber in intelligenter Variante zu kriegen. Sprich mit deinen eigenen, lebendigen Worten.
 
 ## Assortment 22.Dez26
 
@@ -207,7 +218,7 @@ Die Europäische Menschenrechtskonvention hat Verfassungsrang.
 
 Artikel 3 – Verbot der Folter: "Niemand darf der Folter oder unmenschlicher oder erniedrigender Strafe oder Behandlung unterworfen werden."
 
-Das UNO Non-refoulement (französisch auszusprechen) verbietet Abschiebungen hinein in eine Foltergefahr. Non-refoulement empfiehlt eine strenge Auslegung des "Folter ... unterworfen werden" von Artikel 3.
+Das UNO Non-refoulement (französisch auszusprechen) verbietet Abschiebungen hinein in eine Foltergefahr. Non-refoulement empfiehlt also eine strenge Auslegung des "Folter ... unterworfen werden" von Artikel 3.
 
 Drei Flüchtlingsgruppen (afghanische, kubanische und irakisch-kurdische Bürger) klagten gegen Polen, Lettland und Litauen wegen Pushbacks aus 2021/22 nach Belarus.
 
@@ -548,7 +559,7 @@ Zuvor hat Gemini mir "Information Geometry" erklärt
 
 > In the late 1990s, physicists like B. Roy Frieden and later Reginatto showed that you can derive the Schrödinger equation purely from information theory (specifically, minimizing something called Fisher Information, which measures how much information a measurement gives you about an unknown parameter). If you start with classical Hamilton-Jacobi mechanics and simply add the rule "we have limited, fuzzy information about where the particle actually is," the math forces the probability distribution to obey the Schrödinger equation.
 
-Und die standard Textbuchweisheit dass die Mathematik des Lorentz-relativistischen Feldes (nach Fouriertransformation) dieselbe ist wie ein Haufen Galilei-klassischer Teilchen:
+Und die standard Textbuchweisheit dass die Mathematik des Lorentz-relativistischen Feldes (nach Fouriertransformation) dieselbe ist wie ein Haufen Galilei-klassischer Oszillatoren:
 
 > a relativistic field is mathematically identical to a collection of infinite vibrating guitar strings (harmonic oscillators)—and when you combine "fuzzy information" with "oscillation," discreteness becomes mathematically unavoidable.
 
