@@ -6,6 +6,10 @@ categories: Crônica
 ---
 ## Assortment 24.Dez26
 
+### Markt
+
+Christkindlmarkt, Weihnachtsmarkt, Adventmarkt. Was jetzt? Ich bin für letzteres. Denn der Adventmarkt am Hof ist schon weggeräumt. Der Sol ist nicht überall Invictus. Keine Hütterln mehr. Überhaupt weg, nicht bloss zu. Der 24. liegt nicht im Advent. Am 24. ist die Weihnacht. An dem Tag wo der Markt wirklich dorthin gehört wo die Sonne nicht scheint.
+
 ### Zweitbester
 
 Wir sind nur mehr die zweitintelligentesten Wesen dieser Welt. Die Toten sind jetzt schlauer als die Lebendigen. Es gibt jetzt totes Bewusstsein das nie lebendig war. Physik ist die Lehre der unbelebten Materie. Die KI gehorcht einem Skalierungsgesetz, jene Gesetzesart die Physiker so mögen. Je mehr Chips, desto besser, linearer Zusammenhang auf der log-log Skala.
@@ -18,13 +22,15 @@ Dann werden Leute auftauchen die sagen: ich hab die KI gefragt, und die sagt das
 
 ## Assortment 22.Dez26
 
-### Sogenannte Gretchenfrage
+### Final Countdown
 
-Der Atheist wird immer gefragt welche Tatsachen ihn denn von Gott überzeugen könnten. Das ist einfach.
+Der Atheist wird immer gefragt welche Tatsachen ihn denn von Gott überzeugen könnten. Dieser Countdown ist einfach.
 
 Wenn niemand von Neid und Geilheit geplagt wird, wenn keiner mehr lügen muss, wenn rumliegendes Zeug trotzdem nicht wegkommt, wenn jeweils immer beide den Verkehr angenehm finden und niemand abgemurkst wird, wenn jeder geduldig sich akzeptieren lässt und es manchmal auch schafft gar nix zu tun, wenn keiner mehr zwanghaft seinen Gott nennen muss, wenn niemand sich fürchtet die Idealfiguren zu verlieren also jeder allein auf sein Inneres hören kann.
 
 Nur für den Fall dass jemand mal fragen sollte.
+
+Es sind die zehn Gebote von hinten. The Final Countdown.
 
 ### Der Sinn des Lebens
 
