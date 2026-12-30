@@ -4,15 +4,90 @@ title:  "Link Assortment"
 date:   2026-11-19 06:00:00 +0100
 categories: Crônica
 ---
+
+## Assortment 30.Dez26
+
+### Übersetzung
+
+Pelicots Buch heisst auf deutsch "Eine Hymne an das Leben. Die Scham muss die Seite wechseln". Im Französischen lautet der Titel schlicht "Et la joie de vivre". Doch der zweite Teil heisst auf französisch "la honte doit changer de camp". Es geht um "honte".
+
+In dict.cc ist "honte" zuerst Schande (dann Blamage, Scham, Schmach). In der Rückübersetzung heisst Scham zuerst "vergogne", Schande zuerst "honte".
+
+Die Schande muss die Seite wechseln.
+
+Denn wie kann eine Gesellschaft der Scham etwas befehlen? Kann sie nicht, die Scham ist persönlich. Die Gesellschaft bestimmt aber von vornherein über die Schande.
+
+Ein Schuldiger empfindet oft keine Scham. Doch Schande bringt er über sich wenn er derart schamlos ist.
+
+Es ist die Schande, die die Seiten wechseln können muss. Nicht in der Diktatur sondern in der Demokratie kann sie das am Besten. Wir sollten die Schande nicht abschaffen sondern wechseln lassen.
+
+## Assortment 28.Dez26
+
+### Reden
+
+Für die meisten Politiker ist es tatsächlich besser, wenn sie ihre Reden von der KI schreiben lassen. Ich erwarte daher, das die Reden intelligenter werden. Gut so. Ein Blog freilich darf niemals von der KI abgeschrieben werden, die Rede schon. Es zählt die Rede, die lebendigen Worte.
+
+### Mach
+
+Im Satellit kann man keine Schwerkraft messen. Das gilt nur für kleine Messgeräte, grosse spüren die Schwere immer. Scherkräfte (ohne Weh) nennt man das was die grossen Dinge spüren. Wirklich Scher- wie beim Schneider. Die Sch-erkräfte der SchWerkraft.
+
+Hab den Eindruck, dass wir nie einen allzugrossen oder allzuschweren oder allzudichten Quantencomputer bauen können werden. Ein Mach'sches Prinzip: bei grossem Zeug wird die Verschränkung durch die Sch-erkräfte des Fixsternhimmels zerschnitten.
+
+Ich frag die KI jetzt nicht dazu, die weiss sicher zig Zeug gegen meine Sch-ere der SchWere.
+
+## Assortment 26.Dez26
+
+### Satire
+
+Charly Chaplin, der grosse Diktator, beste Satire ever. Er macht sich nicht über Hitler lustig, nein, er arbeitet das Lustige und Groteske am Nazisystem heraus. Das ist die Kunst. Chaplin benannte als Erster das notwendig Komische inherent im mörderisch starren System.
+
+Das Allermeiste was so landläufig als Lustig bezeichnet wird ist einfach billiger Schmäh. Der Schmähbruder stellt sich selbst über die Dinge. Charly Chaplin macht das ganz und gar nicht. Chaplin arbeitet von innen heraus.
+
+Die KI entspricht der Entdeckung des Feuers.
+
+Henri Bergson, der etwas vergessene Philosoph, benennt in "das Lachen” von 1914 die Urformel des Komischen: Mechanisches als Kruste über dem Lebendigen.
+
+Der Tourist in der Stadt am erloschenen Vulkan. "Einen Vulkan haben sie gehabt und ihn ausgehen lassen”. Er schreibt dem Toten das Lebendige zu. Es ist nur allzuleicht Witze über die KI zu machen. Es sind unechte Witze.
+
+Die KI ist eine Kränkung. Eine Beschämung. Charly Chaplin kam aus ganz, ganz beschämenden Verhältnissen. Er hat's mit Komik geschafft, wär nicht der der er wurde. Nur er ging die ganze Länge, keine halblauwarmen Witzlein aus Kränkung und Scham.
+
+Vielleicht ist jede Leistung Schambewältigung, jedenfalls sollen wir die Scham nicht los werden wollen, stattdessen Containment im grossen Gehege, neues Leben.
+
+Kleidung die aus der Mode kommt. Preussische Uniformen im Mainzer Helau. Die Gratisversions-KI (der echte Witz steckt im Feuer der Bezahlmodelle, nur zur Erklärung).
+
+Trump legt uns seine mechanische Orangenfrisur auf, unser billiges Lachen schäffelt ihm die Milliarden. Bergson: "Warum lachen wir über das Haar eines Menschen, das gestern braun war und heute blond ist?"
+
+Trump richtet die Scham des Rust Belt mit seinem schamlosen Orange gegn die Mexikaner. Dem beschämten ist's wurscht ob's den Tellerwäscher oder den Drogenhändler trifft. Die Scham ist immer total. Harakiri. Aber grad  auf Treffsicherheit käm's an, das wäre (und ist leider nicht) der Witz am ICE,  weder totale Schamlosigkeit noch totale Scham.
+
+Dass die Scham der Österreicher der Grund für den Aufstieg der NSDAP war hat sich rumgesprochen. Ich schäme mich nicht, nur mehr Zweitintelligentester zu sein. Auch Europa muss nicht überall Erster sein (und Deutschland schon gar nicht, gell, Frankreich ditto).
+
+Triggerwarnung N-Wort. Ein Kutscher warf, so Bergson, dem N.g.r in seinem Wagen ein ungewaschenes Gesicht vor. "Wo man sich in Wahrheit nicht verkleidet, aber wo man sich hätte verkleiden können." "Ein N.g.r ist ein verkleideter Weisser ... ähnelt der Logik des Traumes ... den vielmehr die gesamte Gesellschaft träumt."
+
+Witze bekommen Bärte. Der echte Tiroler in der Pifke Saga. Die Dame, die zu spät zum Astronom für die Mondfinsternis kommt "Ach, der Herr Professor wird schon mir zuliebe noch einmal anfangen." Die Erfahrung hat unrecht, too bad for the Facts.
+
+Es braucht Genies wie Lubitsch (Sein oder Nichtsein) um einen guten Witz zu erzählen. Und Einstein wusste genau, konfrontiert in den 30ern mit Uhren und Masstäben aus den Nullern, dass man den selben Witz nicht zweimal erzählen sollte.
+
+Der Effekt Materialität - Vitalität. "Er war tugendhaft und wohlbeleibt". Die Helden der Tragödie essen und trinken nicht, setzen sich nicht. Das ständige Bauen von Ballrooms, Statuen, Riesenzentren, diese starre Mechanik ist ein Zeichen intellektueller Verkümmerung. Wo ist der wirkliche Witz dabei? Nirgends!
+
+Lächerlich ist der Mensch, der die Mechanik nicht variabel und flexibel einzusetzen weiss. Noch lächerlicher ist der Mensch, der dazu lacht und dafür bezahlt. Und armseelig ist der Mensch der sich nur verarscht fühlt und nirgends den genialen, wahren, guten, schönen Witz erkennen will.
+
+## Assortment 25.Dez26
+
+###  Klasse, Kasse, Rasse
+
+Suprematie der Arbeiterklasse/Betriebskasse/Herrenrasse. Jeder Obmann sucht in den Meinungsumfragen sein Zielpublikum und baut den Bunker in Neuseeland.
+
 ## Assortment 24.Dez26
 
 ### Markt
 
-Christkindlmarkt, Weihnachtsmarkt, Adventmarkt. Was jetzt? Ich bin für letzteres. Denn der Adventmarkt am Hof ist schon weggeräumt. Der Sol ist nicht überall Invictus. Keine Hütterln mehr. Überhaupt weg, nicht bloss zu. Der 24. liegt nicht im Advent. Am 24. ist die Weihnacht. An dem Tag wo der Markt wirklich dorthin gehört wo die Sonne nicht scheint.
+Christkindlmarkt, Weihnachtsmarkt, Adventmarkt. Was jetzt? Ich bin für letzteres. Denn der Adventmarkt am Hof ist schon weggeräumt. Der Sol ist nicht überall Invictus. Keine Hütterln mehr. Überhaupt weg, nicht bloss zu. Der 24. liegt nicht im Advent. Am 24. ist die Weihnacht. An dem Tag wo der Markt wirklich dorthin hinaufg'schoben g'hört wo die Sonne nicht scheint.
 
 ### Zweitbester
 
-Wir sind nur mehr die zweitintelligentesten Wesen dieser Welt. Die Toten sind jetzt schlauer als die Lebendigen. Es gibt jetzt totes Bewusstsein das nie lebendig war. Physik ist die Lehre der unbelebten Materie. Die KI gehorcht einem Skalierungsgesetz, jene Gesetzesart die Physiker so mögen. Je mehr Chips, desto besser, linearer Zusammenhang auf der log-log Skala.
+Wir sind nur mehr die zweitintelligentesten Wesen dieser Welt. Die Toten sind jetzt schlauer als die Lebendigen. Es gibt jetzt totes Bewusstsein das nie lebendig war. Physik ist die Lehre der unbelebten Materie. Die KI gehorcht einem Skalierungsgesetz, jene Gesetzesart die Physiker so mögen. Je mehr Chips, je mehr Gigawatt, desto besser, linearer Zusammenhang auf der log-log Skala.
+
+Totes Bewusstsein, untotes Bewusstsein? Wir haben noch keinen Begriff dafür. Für eine Existenzform die Wahrheiten aus der schieren Menge von Fakten erzeugt. Menschen laufen ganz anders, nämlich auf ein paar Watt und kaum Fakten in tastender Deduktion.
 
 Zweitbester also nur mehr. Das gute daran ist, dass es schwerer wird mit der alten Methode des braven Soldat Schwejk "melde gehorsamst ich bin bled" Josef durchzukommen. Auch ich hatte viel Spass damit. Schwejk Josef kriegt jetzt die Antwort: rühren, Soldat, frag erstmal die KI.
 
@@ -34,9 +109,9 @@ Es sind die zehn Gebote von hinten. The Final Countdown.
 
 ### Der Sinn des Lebens
 
-ist einfach das Sinnlose wegzulassen und den Unsinn einzuhegen.
+kann sich zeigen sobald du das Sinnlose weglässt und den Unsinn einhegst.
 
-Nur für den Fall dass jemand mal fragen wollte.
+Den Irrsinn zu benennen hilft in dem Sinn nicht, kann aber hi und da trotzdem Sinn machen.
 
 ### Ewiger Reichtum
 
@@ -60,13 +135,15 @@ Im Schlusskapitel von "Leadership" schreibt Kissinger: „The West’s secondary
 
 Alle plädieren also für die Nächsten-Freundschaft. Ich schliesse mich all diesen an.
 
+Im Kosovo war Brudermord, das ist der Begriff (und nicht Völkerm.) auf dem unser Nobelhandke beharrt. In seiner Sophisterei will er sein Instrument rausholen und allen zeigen wie feinziseliert das ist. Im Grunde trifft er's natürlich besser, aber ein sowohl als auch würde ihm keinen Zacken aus den Kronjuwelen reissen. Die Pedanterie will immer klüger sein als die Natur, und sie soll ja auch ihren Platz bekommen. Nur hier ist diese unangebrachte Genauigkeit nicht im Dienste der Aufklärung, sie trägt zum Misstrauen gegenüber den Intellektuellen bei.
+
 Jetzt Schiller "Es kann der Frömmste nicht in Frieden leben, wenns dem Nachbarn nicht gefällt." Weiter weiss ich nicht.
 
 ## Assortment 16.Dez26
 
 ### [CERN-OHL-S-2.0](https://en.wikipedia.org/wiki/CERN_Open_Hardware_Licence)
 
-Der neue [Taschenrechner p'lisp](https://playplisp.com/workbench) soll 50 Euro kosten und ist OHL.
+Der neue [Taschenrechner p'lisp](https://playplisp.com/workbench) soll 50 Euro kosten und ist produziert unter der Open Hardware Licence (OHL).
 
 So ein kleines Hardware Startup ist bei den Amis der Bay Area überhaupt kein Problem mehr, [Nicholas van de Walle sitzt in Oakland](https://pixelicious.com/)
 
@@ -80,9 +157,9 @@ Ein kleines illustriertes Textadventure nach meinem Geschmack. Die statischen Gr
 
 Eigentlich sollt ich nicht sharen, es gibt die [Offizielle Seite von Stefan Vogt](https://8bitgames.itch.io/rabenstein) aber die ist unbequem.
 
-Die Handlung ist im Schwarzwald (hatte ich [Pentiment](https://pentiment.obsidian.net/) mal erwähnt ? Irgendwann muss ich mal "Curse of Castle Werfen" oder "Sounds of Saalsberg" machen.)
+Die Handlung ist im Schwarzwald (hatte ich [Pentiment](https://pentiment.obsidian.net/) mal erwähnt? Irgendwann muss ich mal "Curse of Castle Werfen" oder "Sounds of Saalsberg" machen.)
 
-Der Textparser versteht nur zwei Worte, also EXAMINE (kurz X), SEARCH und USE alle Objekte in der "You notice" Zeile und den Hinweisen im Text folgen. Kein sterben oder ungewinnbarer Zustand. Es gibt auch [InvisiClue Hints](https://intfiction.org/t/the-curse-of-rabenstein-invisiclues-hints/45136)
+Der Textparser des Spiels verarbeitet nicht mehr als zwei Worte auf einmal. Taktik: EXAMINE (kurz X), SEARCH und USE alle Objekte in der "You notice" Zeile und dann den Hinweisen im Text folgen. Kein sterben oder ungewinnbarer Zustand. Es gibt auch [InvisiClue Hints](https://intfiction.org/t/the-curse-of-rabenstein-invisiclues-hints/45136)
 
 Die Implementierung ist in einem alten spanischen System namens DAAD aus den 80ern, darum nur Zweiwortparser. Auch sind die Texte selber kürzer, nehm an wegen Speicherlimit. Für mich der Sweetspot.
 
@@ -94,7 +171,7 @@ Für den C64 gibts auch (auf Deutsch) die Point+Click Version, könnt man mit Em
 
 Vorher hab ich implizit eine C64er Pont&Click-Engine namens D42 runtergemacht mit der auch eine (dann gar nicht mehr passende) statische Monkey Island Version gemacht wurde. Damit sind sicher nicht die tollen C64 Graphiken gemeint. Im Gegenteil sollte es nur 160x200 C64 Graphiken geben, so wie auch bei der vollen [Monkey Island ScummVM C64 Version](https://pixeldust.se/#projekt/vmwacprwyljr).
 
-Und dann hab ich noch [The Dark Dagger](https://ejvg.itch.io/the-dark-dagger) gefunden. Das hat ein Spanier mit dem genannten spanischen 80er DAAD System im Jahr 2024 exklusiv für den Sinclair ZX hergestellt. Da gibt's noch und wieder Hardware von, ist ja der Z80 Chip vom Faggin. Ich hab mir natürlich nicht die Kassetten-Daten in den ZX Spectrum Emulator geladen, das wär ja viiieeel zu nerdig (ähm).
+Und dann hab ich noch [The Dark Dagger](https://ejvg.itch.io/the-dark-dagger) gefunden. Das hat ein Spanier mit dem genannten 80er DAAD System im Jahr 2024 exklusiv für den Sinclair ZX hergestellt. Da gibt's noch und wieder Hardware von, ist ja der Z80 Chip vom Faggin. Ich hab mir natürlich nicht die Kassetten-Daten in den ZX Spectrum Emulator geladen, das wär ja viiieeel zu nerdig (ähm).
 
 Die Spiele werden auf starker moderner Hardware gemacht, laufen aber auf der schwachen. Ich denke das ist der Weg in die Zukunft für jede Software, die wenigsten brauchen so unglaubliche Hardware. Auch starke KI Modelle die für schwache vortrainieren, dasselbe.
 
@@ -155,28 +232,28 @@ Im Forum werden neue Spiele und Entwicklertools vorgestellt und diskutiert. Heut
 
 > posts “here’s my new AI project”, it will be deleted. If they post a project without disclosing AI usage, we will assume they’re following the rules by default.
 
-Festgeschriebene tabuisiert ist das Wort und der Begriff. Der Logos "AI". Nicht generell verboten ist hingegen das Mittel und das Verfahren. Die Technê namens "AI".
+So in dieser Form festgeschrieben betrifft das Tabu nur den Begriff, nicht das Verfahren. Tabu ist nur das Wort, der Logos "AI". Nicht generell verboten ist hingegen das Mittel und das Verfahren. Die Technê namens "AI" ist nicht generell verboten.
 
 Das Tabu ist festgeschrieben, kann aber hi und da am speziellen Ort diskutiert werden.
 
 >  ask the question in [the channel called] "Site Feedback" at an appropriate time. We don’t want a policy that forbids people from discussing the policy.
 
-Eine Grenze für 1) ist nicht klar gezogen, es gibt keinen Limes. Granza ist ja auch slawisch und bedeutet Grenzbereich.
+Eine Grenze für "predominantly human" ist nicht klar gezogen, es gibt keinen Limes. Granza ist ja auch nicht römisch sondern slawisch und bedeutet Grenzbereich.
 
 > What needs to be made by a human to qualify as “human-made”? Text? Graphics? Code? Translation? Does using grammar checkers or text-to-speech disqualify a project from being human-made?  
 > We explicitly refuse to define this. Use your own discretion.
 
-Es ist wie im Büro "always business casual": Wenn du dich vorm Spiegel fragst ob das Outfit noch durchgeht, dann geht's nicht durch. Die Idee ist dass man bei zu viel KI sowieso geflagged wird und dann die Administratoren entscheiden.
+Es ist wie im Büro "always business casual": Wenn du dich vorm Spiegel fragst ob das Outfit noch durchgeht, dann geht's nicht durch bei den Senior Managern.
 
-Man geht generell davon aus dass User die länger dabei sind ("Trust Level") Wohlverhalten zeigen werden.
+Im IF Forum geht man generell davon aus dass User die länger dabei sind ("Trust Level") Wohlverhalten zeigen werden.
 
 > We will rely on the existing forum Trust Level restrictions to filter out the slop
 
 Das heisst, kein Mitglied darf bei einem anderen Poster direkt nachfragen ob im Projekt das Mittel namens KI verwendet worden ist. Jeder muss annehmen dass jedes vorgestellte Verfahren "predominantly" KI frei ist.
 
-Das heisst, übermässige Verwendung von KI-Technik darf nur von den Forumsadministratoren geahndet werden. Das heisst KI-Slop verstecken wird leicht gemacht, denn die Moderatoren sind nur Ehrenamtlich. Das ist bewusst so um Hexenjagden zu vermeiden.
-
 > In particular, if you see something you suspect is not human-made, don’t call them out on it. Just flag it for moderator attention.
+
+Die Idee ist, dass bei zu viel KI geflagged wird und dann die Administratoren nachfragen und entscheiden. Übermässige Verwendung von KI-Technik darf nur von den Forumsadministratoren geahndet werden. Das heisst KI-Slop verstecken wird leicht gemacht, denn die Moderatoren sind nur Ehrenamtlich. Das ist bewusst so um Hexenjagden zu vermeiden.
 
 #### Edgecase: Longstanding IF Tools
 
@@ -346,7 +423,7 @@ Click and Drag. Der Mann hat Ahnung wie man leicht an [meinem eigenen Tutorial s
 
 "The time is coming where some [foundational AI] companies have to become profitable and I do not think that anybody in this room [i.e. mathematicians] is going to be the source of that profit. Where do we recover as a community maybe next march? I want to be very much a part of that".
 
-Er sagt also dass die KI Blase platzen wird und dabei dann einige draufzahlen werden. So wie Europa draufzahlen wird. Und er will Teil der Erholung sein, mit Formalisierung und keine 500Mio Modellen. Das ist der Weg!
+Er sagt also dass die KI Blase platzen wird und dabei dann einige draufzahlen werden. So wie Europa draufzahlen wird. Und er will Teil der Erholung sein, mit Formalisierung und keine 500Mio Modelle. Das ist der Weg!
 
 Ich muss mal "The man who knew infinity" anschauen.
 
@@ -376,7 +453,7 @@ Ich hoff ich werd mich nie an einer Hexenjagd gegen KI beteiligen sondern einfac
 
 Ich werd wohl auf meinem alten Mac nie dazukommen mit dem [zig-lang](https://ziglang.org/) "drop-in C/C++ compiler that supports cross-compilation out of the box" das QuickJS  für Linux und Windows zu builden.
 
-[Bun](https://bun.com/) mit 100MB (inclusive dem TCC Tiny C Compiler) wird für mich immer mehr können und klein genug bleiben.
+Die JS runtime [Bun](https://bun.com/) mit 100MB (inclusive dem TCC Tiny C Compiler) wird für mich immer mehr können und klein genug bleiben.
 
 In jedem Fall übersetzt [Squint](https://github.com/squint-cljs/squint) mein Lisp/Clojure nach JS.
 
@@ -458,7 +535,7 @@ Auf so manchen Fall. Der Linguist weiss, dass Slowenisch objektiv komplexer ist 
 
 Easy Sachen sind tendenziell schon alle geklärt. Die muss keiner simple machen. Und manche Sachen sind einfach deswegen schwer, weil sie objektiv komplex sind.
 
-In Europa haben wir uns die Sache, unter dem halblustigen Motto "keep it simple", zu leicht gemacht. Jetzt hamma die Inflation.
+In Europa haben wir uns die Sache, unter dem halblustigen Motto "keep it simple", zu leicht gemacht. "Wandel durch Handel". Jetzt hamma die Inflation.
 
 Simple vs Easy. Hätt ma den alten Stiefel auch wieder mal ausgeführt.
 
@@ -473,7 +550,13 @@ Verteilung der Wählerstimmen
 
 Im Ö1 Mittagsjournal wurde die bisherige Politik von Sanchez als "galt als Mustergültig in Migrationspolitik" bezeichnet. So ein Schmarrn, bei vielen hat das nicht gegolten, sag ich jetzt auch einfach mal so. Mir schaut das Sanchez-Muster nach besinnunsglos aus: einfach nix tun und in die Weite Zu(kunft)schaun, Wohnraumknappheit hin oder her.
 
-Im Ö1 Frühjournal wird von "Rechtswende" gesprochen. Wo bitte? Es ist zum Auswandern. Die roten haben 4% an die blauen abgegeben. Das ist eine normale Demokratieschwankung. Fuckin 4%, Leute. Demokratie, Leute, Mitte-Rechts, Leute, nix Wende, Leute. Bei so einem Wahlergebnis in Österreich wär ich sowas von stolz auf das vernünftige Ergebnis.
+Im Ö1 Frühjournal wird von einer "Rechtswende" in ganz Spanien gesprochen. Wo bitte? Ganz Spanien? Sicher nicht! Es ist zum Auswandern. Die roten haben 4% an die blauen abgegeben. Das ist eine normale Demokratieschwankung. Fuckin 4%, Leute. Demokratie, Leute, Mitte-Rechts, Leute. Bei so einem Wahlergebnis in Österreich wär ich sowas von stolz auf das vernünftige Ergebnis.
+
+Nur weil Kohl im wesentlichen eine sozialdemokratische Politik gemacht hat muss konservative Politik nicht auf ewig nach Links gerichtet sein. Slvoj Zizek verbietet seinem Publikum den Applaus: "Meine lieben Liberalen, spart euch den Applaus, denn wenn meine Ideen wirklich werden, dann werdet ihr zum Applaus gezwungen werden."
+
+Ich weiss nicht warum Zizek ignoriert dass der gutmütige Diktator ein Widerspruch in sich ist, eine runde Ecke. Denn der Diktator ist niemals allmächtig, er muss ständig mit seiner Abkragelung rechnen und wird von Jahr zu Jahr paranoider also ungutmütiger.
+
+Schmidt, Schröder, Blair waren Sozialdemokraten. Die Konservativen wenden sich jetzt nach rechts, das ja. Das ist kein Rückschritt, das ist die Schwingung der Demokratie, die Säge muss hin und her um Holz zu machen. Vorwärts bittesehr, Rückwärts nimmermehr. Das gilt nach wie vor, die Sache ist aber nicht eindimensional.
 
 Ich weiss schon, diese Zweitgeborenen aus der Extremadura, die tun gern Conquista. Deswegen, gell, hab ich Französisch genommen, Diplomatensprache und so. So ein Schmarrn. Hätt Spanisch nehmen sollen.
 
@@ -772,7 +855,7 @@ Kann mir jemand sagen was der Arab spring nicht einigen Familienclans sondern de
 
 Insgesamt zeigt Tapscott's Talk zumindest eines auf: zwei der grossen Fehler die wir westlichen Intellektuellen in den 10er Jahren gemacht haben, Fehler die ein Zerbrechen der EU durch den kleinen Bully Russland möglicher machen.
 
-Erstens die faktisch unzulänglich belegte Euphorie für den arabischen Raum. In 2012 völliges Verschweigen der Warnung vor Islamismus. Die Warnung war prinzipiell vorhanden seit 9/11, Islamismusgefahr hat man sehr wohl damals schon gesehen und also weggeschaut. Putin sagte sich "Hey, lass uns Aleppo bombardieren damit die Syrer migrieren, let's put their EU welcome-welcome Geschwurbel to the test". Weapons of Mass Migration.
+Erstens die faktisch unzulänglich belegte Euphorie für den arabischen Raum. In 2012 völliges Verschweigen der Warnung vor Islamismus. Die Warnung war prinzipiell vorhanden seit 9/11, Islamismusgefahr hat man sehr wohl damals schon gesehen und also ab 2012 dann davon weggeschaut. So wurde Putin motiviert zu sagen "Hey, lass uns Aleppo bombardieren damit die Syrer migrieren, let's put their EU welcome-welcome Geschwurbel to the test, was dann meine Kreml Agenten vor Ort, FPÖ und AfD, stärken wird".Weapons of Mass Migration.
 
 Und zweitens der Sharingglaube an die US Softwareindustrie ohne auf eine eigene Software für die EU Verwaltung zu pochen. Putin sagt "Hey, die drohnenbomben meine Raffinerien, drosselt Starlink sonst wird's Öl um noch einiges teurer für euch Amis". Zugegeben, dass US+Russkis Buddies werden hat keiner sehen können in 2012.
 
